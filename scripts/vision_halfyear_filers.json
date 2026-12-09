@@ -7259,6 +7259,11 @@
 "why": "stock page row 20260331 proven 6 months (row_periods)",
 "sym": "VIAZ"
 },
+"NSE|VICTORYEV": {
+"since": "2026-12-08",
+"why": "vision read 20260930: half-year columns only",
+"sym": "VICTORYEV"
+},
 "NSE|VIESL": {
 "since": "2026-11-15",
 "why": "stock page row 20260331 proven 6 months (row_periods)",
@@ -7383,6 +7388,11 @@
 "since": "2026-11-15",
 "why": "stock page row 20260331 proven 6 months (row_periods)",
 "sym": "WALPAR"
+},
+"NSE|WATRANA": {
+"since": "2026-12-09",
+"why": "vision read 20260930: half-year columns only",
+"sym": "WATRANA"
 },
 "NSE|WHITEFORCE": {
 "since": "2026-11-15",

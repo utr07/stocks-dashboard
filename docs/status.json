@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T21:36:25Z",
+ "generated_utc": "2026-12-08T21:36:32Z",
  "ok": false,
  "checked": 93,
  "bad": [
@@ -23,7 +23,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 7559398,
+   "bytes": 5703827,
    "age_hours": 5.5
   },
   {
@@ -37,7 +37,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 1699560,
+   "bytes": 1653576,
    "age_hours": 5.5
   },
   {
@@ -51,7 +51,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 4984,
+   "bytes": 2822,
    "age_hours": 5.5
   },
   {
@@ -80,8 +80,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 997667,
-   "age_hours": 18.2
+   "bytes": 1012412,
+   "age_hours": 5.5
   },
   {
    "file": "insider.json",
@@ -95,8 +95,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 431144,
-   "age_hours": 18.0
+   "bytes": 434448,
+   "age_hours": 5.2
   },
   {
    "file": "delivery.json",
@@ -110,8 +110,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 130343,
-   "age_hours": 18.4
+   "bytes": 134213,
+   "age_hours": 5.8
   },
   {
    "file": "delivery_hist.json",
@@ -122,8 +122,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 4205738,
-   "age_hours": 29.7
+   "bytes": 4213318,
+   "age_hours": 5.8
   },
   {
    "file": "volume.json",
@@ -136,8 +136,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 29720,
-   "age_hours": 18.4
+   "bytes": 33314,
+   "age_hours": 5.8
   },
   {
    "file": "index_monthly.json",
@@ -150,8 +150,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 121641,
-   "age_hours": null
+   "bytes": 121633,
+   "age_hours": 5.7
   },
   {
    "file": "indices.json",
@@ -164,8 +164,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 92187,
-   "age_hours": 18.2
+   "bytes": 92124,
+   "age_hours": 5.9
   },
   {
    "file": "indices_hist.json",
@@ -176,8 +176,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 678663,
-   "age_hours": 18.2
+   "bytes": 692802,
+   "age_hours": 5.9
   },
   {
    "file": "ipos.json",
@@ -190,8 +190,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 13463,
-   "age_hours": 18.3
+   "bytes": 14212,
+   "age_hours": 8.3
   },
   {
    "file": "actions.json",
@@ -204,8 +204,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 21732,
-   "age_hours": 18.5
+   "bytes": 15863,
+   "age_hours": 8.0
   },
   {
    "file": "results_feed.json",
@@ -218,8 +218,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 1141392,
-   "age_hours": 2.5
+   "bytes": 969591,
+   "age_hours": 4.5
   },
   {
    "file": "results_calendar.json",
@@ -232,8 +232,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 621,
-   "age_hours": 2.5
+   "bytes": 634,
+   "age_hours": 4.5
   },
   {
    "file": "quarterly_results.json",
@@ -246,8 +246,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 2386678,
-   "age_hours": 7.3
+   "bytes": 2389753,
+   "age_hours": 5.6
   },
   {
    "file": "sf_fundamentals.json",
@@ -260,8 +260,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 4882372,
-   "age_hours": 22.4
+   "bytes": 4884196,
+   "age_hours": 5.6
   },
   {
    "file": "sf_revop.json",
@@ -272,8 +272,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 7095177,
-   "age_hours": 22.4
+   "bytes": 7098221,
+   "age_hours": 5.6
   },
   {
    "file": "results_season.json",
@@ -286,8 +286,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 253260,
-   "age_hours": 7.3
+   "bytes": 253258,
+   "age_hours": 5.6
   },
   {
    "file": "fii_dii.json",
@@ -300,8 +300,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 20251,
-   "age_hours": 23.4
+   "bytes": 20511,
+   "age_hours": 6.8
   },
   {
    "file": "fii_dii_monthly.json",
@@ -315,7 +315,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 12306,
-   "age_hours": 23.4
+   "age_hours": 6.8
   },
   {
    "file": "fii_fo.json",
@@ -328,8 +328,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 1501282,
-   "age_hours": 23.4
+   "bytes": 1502340,
+   "age_hours": 6.8
   },
   {
    "file": "fii_fo_lots.json",
@@ -342,8 +342,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 779905,
-   "age_hours": 23.4
+   "bytes": 780471,
+   "age_hours": 6.8
   },
   {
    "file": "nifty.json",
@@ -360,8 +360,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 128730,
-   "age_hours": 23.4
+   "bytes": 128773,
+   "age_hours": 6.8
   },
   {
    "file": "nifty500.json",
@@ -375,8 +375,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 77379,
-   "age_hours": 23.4
+   "bytes": 77421,
+   "age_hours": 6.8
   },
   {
    "file": "nifty_bank.json",
@@ -389,8 +389,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 79445,
-   "age_hours": 23.4
+   "bytes": 79488,
+   "age_hours": 6.8
   },
   {
    "file": "bse_sme_ipo.json",
@@ -403,9 +403,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 7.7 d ago (limit 4.6 d)",
+   "detail": "last commit 10.7 d ago (limit 4.6 d)",
    "bytes": 198791,
-   "age_hours": 186.0
+   "age_hours": 258.0
   },
   {
    "file": "bse_sme_ipo/members.json",
@@ -417,9 +417,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 7.7 d ago (limit 4.6 d)",
+   "detail": "last commit 10.7 d ago (limit 4.6 d)",
    "bytes": 30635,
-   "age_hours": 186.0
+   "age_hours": 258.0
   },
   {
    "file": "survivorship/bsesmeipo.json",
@@ -431,9 +431,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 7.7 d ago (limit 4.6 d)",
+   "detail": "last commit 10.7 d ago (limit 4.6 d)",
    "bytes": 135751,
-   "age_hours": 186.0
+   "age_hours": 258.0
   },
   {
    "file": "nifty_sme_emerge.json",
@@ -447,7 +447,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 168598,
+   "bytes": 168750,
    "age_hours": 7.5
   },
   {
@@ -481,7 +481,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 288832,
-   "age_hours": 137.7
+   "age_hours": 209.7
   },
   {
    "file": "survivorship/niftysmeemerge.json",
@@ -494,8 +494,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 174434,
-   "age_hours": 22.4
+   "bytes": 174362,
+   "age_hours": 5.5
   },
   {
    "file": "india_vix.json",
@@ -508,8 +508,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 69177,
-   "age_hours": 23.4
+   "bytes": 69215,
+   "age_hours": 6.8
   },
   {
    "file": "daily_moves.bin",
@@ -522,8 +522,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 825857,
-   "age_hours": 29.5
+   "bytes": 826097,
+   "age_hours": 5.5
   },
   {
    "file": "daily_moves_x.bin",
@@ -536,8 +536,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 2257386,
-   "age_hours": 29.5
+   "bytes": 2258006,
+   "age_hours": 5.5
   },
   {
    "file": "nifty500_turnover.json",
@@ -551,7 +551,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 5320,
-   "age_hours": 29.5
+   "age_hours": 5.5
   },
   {
    "file": "market_breadth.json",
@@ -565,8 +565,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 206673,
-   "age_hours": 29.5
+   "bytes": 206743,
+   "age_hours": 5.5
   },
   {
    "file": "market_breadth_pit.json",
@@ -579,8 +579,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 490770,
-   "age_hours": 29.5
+   "bytes": 490934,
+   "age_hours": 5.5
   },
   {
    "file": "survivorship/nifty500.json",
@@ -593,8 +593,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 394662,
-   "age_hours": 29.5
+   "bytes": 394442,
+   "age_hours": 5.5
   },
   {
    "file": "survivorship/nifty50.json",
@@ -607,8 +607,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 38371,
-   "age_hours": 29.5
+   "bytes": 38348,
+   "age_hours": 5.5
   },
   {
    "file": "survivorship/niftybank.json",
@@ -621,8 +621,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 7257,
-   "age_hours": 29.5
+   "bytes": 7255,
+   "age_hours": 5.5
   },
   {
    "file": "shareholding.json",
@@ -635,7 +635,7 @@
    "static": true,
    "status": "ok",
    "detail": "",
-   "bytes": 2168992,
+   "bytes": 2169640,
    "age_hours": null
   },
   {
@@ -649,7 +649,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 110,
+   "bytes": 116,
    "age_hours": 5.3
   },
   {
@@ -664,7 +664,7 @@
    "static": true,
    "status": "ok",
    "detail": "",
-   "bytes": 7483691,
+   "bytes": 7484401,
    "age_hours": null
   },
   {
@@ -692,7 +692,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 2214388,
+   "bytes": 2215686,
    "age_hours": 6.3
   },
   {
@@ -720,7 +720,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 23077,
+   "bytes": 23111,
    "age_hours": 5.3
   },
   {
@@ -735,7 +735,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 836588,
-   "age_hours": 3.5
+   "age_hours": 75.5
   },
   {
    "file": "bse_universe.json",
@@ -747,7 +747,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 288402,
-   "age_hours": 198.5
+   "age_hours": 270.5
   },
   {
    "file": "bse_fundamentals.json",
@@ -772,8 +772,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 1838791,
-   "age_hours": 2.6
+   "bytes": 1838898,
+   "age_hours": 2.5
   },
   {
    "file": "bse_prices.bin",
@@ -786,7 +786,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 21521345,
+   "bytes": 21561307,
    "age_hours": 6.8
   },
   {
@@ -802,7 +802,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 21,
-   "age_hours": 30.1
+   "age_hours": 6.1
   },
   {
    "file": "stock_data.bin",
@@ -817,8 +817,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 20832732,
-   "age_hours": 4.9
+   "bytes": 20889345,
+   "age_hours": 10.9
   },
   {
    "file": "dash_slim.bin",
@@ -832,8 +832,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 2368394,
-   "age_hours": 25.6
+   "bytes": 2370493,
+   "age_hours": 9.9
   },
   {
    "file": "live_tracking.json",
@@ -847,8 +847,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 176020,
-   "age_hours": 29.8
+   "bytes": 179692,
+   "age_hours": 5.8
   },
   {
    "file": "results_coverage.json",
@@ -861,7 +861,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 3480,
+   "bytes": 4109,
    "age_hours": 2.5
   },
   {
@@ -887,7 +887,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 24036,
+   "bytes": 221,
    "age_hours": 3.2
   },
   {
@@ -899,8 +899,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 564562,
-   "age_hours": 21.6
+   "bytes": 563686,
+   "age_hours": 4.8
   },
   {
    "file": "nse-bse-dashboard.html",
@@ -912,7 +912,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 71691,
-   "age_hours": 25.6
+   "age_hours": 9.9
   },
   {
    "file": "vision_fills.json",
@@ -925,7 +925,7 @@
    "static": true,
    "status": "ok",
    "detail": "",
-   "bytes": 670146,
+   "bytes": 670666,
    "age_hours": null
   },
   {
@@ -937,7 +937,7 @@
    "static": true,
    "status": "ok",
    "detail": "",
-   "bytes": 25022,
+   "bytes": 25080,
    "age_hours": null
   },
   {
@@ -951,8 +951,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 874602,
-   "age_hours": 21.6
+   "bytes": 874574,
+   "age_hours": 4.8
   },
   {
    "file": "mf_history.bin",
@@ -965,8 +965,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 8042244,
-   "age_hours": 21.6
+   "bytes": 8049038,
+   "age_hours": 4.8
   },
   {
    "file": "known_fundamental_gaps.json",
@@ -1015,8 +1015,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 4052,
-   "age_hours": 30.2
+   "bytes": 9244,
+   "age_hours": 6.8
   },
   {
    "file": "ideas/ideas.json",
@@ -1029,7 +1029,7 @@
    "static": true,
    "status": "ok",
    "detail": "",
-   "bytes": 3896056,
+   "bytes": 3973425,
    "age_hours": null
   },
   {
@@ -1043,8 +1043,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 41975,
-   "age_hours": 30.5
+   "bytes": 42365,
+   "age_hours": 6.8
   },
   {
    "file": "ideas/universe.json",
@@ -1057,7 +1057,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 257187,
+   "bytes": 259092,
    "age_hours": 30.5
   },
   {
@@ -1072,7 +1072,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 1618270,
-   "age_hours": 30.5
+   "age_hours": 6.8
   },
   {
    "file": "ideas/spot.json",
@@ -1084,9 +1084,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 8.3 d ago (limit 3.3 d)",
+   "detail": "last commit 11.3 d ago (limit 3.3 d)",
    "bytes": 9025,
-   "age_hours": 199.3
+   "age_hours": 271.3
   },
   {
    "file": "ideas/trade/meta.json",
@@ -1100,7 +1100,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 3561,
-   "age_hours": 415.2
+   "age_hours": 487.2
   },
   {
    "file": "ideas/wpi.json.gz",
@@ -1114,7 +1114,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 244301,
-   "age_hours": 967.4
+   "age_hours": 1039.4
   },
   {
    "file": "ideas/govt.json",
@@ -1126,9 +1126,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 8.3 d ago (limit 3.3 d)",
+   "detail": "last commit 11.3 d ago (limit 3.3 d)",
    "bytes": 444,
-   "age_hours": 199.3
+   "age_hours": 271.3
   },
   {
    "file": "ideas/theme_map.json",
@@ -1142,7 +1142,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 77246,
-   "age_hours": 246.9
+   "age_hours": 318.9
   },
   {
    "file": "ideas/india_spot.json",
@@ -1155,8 +1155,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 135369,
-   "age_hours": 30.5
+   "bytes": 135839,
+   "age_hours": 6.8
   },
   {
    "file": "ideas/nmdc_history.json",
@@ -1170,7 +1170,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 52695,
-   "age_hours": 30.5
+   "age_hours": 6.8
   },
   {
    "file": "ideas/india_history.json.gz",
@@ -1184,7 +1184,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 312764,
-   "age_hours": 30.5
+   "age_hours": 6.8
   },
   {
    "file": "ideas/minsteel_mumbai.json",
@@ -1198,7 +1198,7 @@
    "status": "ok",
    "detail": "",
    "bytes": 13607,
-   "age_hours": 199.3
+   "age_hours": 271.3
   },
   {
    "file": "ideas/feeds_status.json",
@@ -1210,9 +1210,9 @@
    ],
    "static": false,
    "status": "stale",
-   "detail": "last commit 8.3 d ago (limit 3.3 d)",
+   "detail": "last commit 11.3 d ago (limit 3.3 d)",
    "bytes": 2523,
-   "age_hours": 199.3
+   "age_hours": 271.3
   },
   {
    "file": "xcheck.json",
@@ -1225,7 +1225,7 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 1063885,
+   "bytes": 1060094,
    "age_hours": 19.8
   },
   {
@@ -1239,8 +1239,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 322978,
-   "age_hours": 30.5
+   "bytes": 323545,
+   "age_hours": 6.5
   },
   {
    "file": "results_feed.json",
@@ -1251,9 +1251,9 @@
    "pages": [],
    "static": false,
    "status": "stale",
-   "detail": "newest 'bseindia' row is 8.2 d old (limit 5.0 d) \u2014 that source has stopped feeding",
+   "detail": "newest 'bseindia' row is 11.2 d old (limit 5.0 d) \u2014 that source has stopped feeding",
    "bytes": null,
-   "age_hours": 197.5
+   "age_hours": 269.5
   },
   {
    "file": "release_asset",
@@ -1265,8 +1265,8 @@
    "static": false,
    "status": "ok",
    "detail": "",
-   "bytes": 219726247,
-   "age_hours": 18.0
+   "bytes": 219855054,
+   "age_hours": 6.3
   },
   {
    "file": "repo_head",
@@ -1279,7 +1279,7 @@
    "status": "ok",
    "detail": "",
    "bytes": null,
-   "age_hours": 17.9
+   "age_hours": 6.2
   },
   {
    "file": "supabase_rpc",
