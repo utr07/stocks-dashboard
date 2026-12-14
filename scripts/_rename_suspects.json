@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-14",
  "pairs": [
   {
    "old": "ABCOTS",
@@ -198,6 +198,17 @@
    "newFirst": 20261120,
    "oldIsin": "INE551C01044",
    "newIsin": "INE551C01044"
+  },
+  {
+   "old": "SURANI",
+   "new": "SINGLON",
+   "via": "symbolchange.csv",
+   "oldName": "Surani Steel Tubes Limited",
+   "newName": "SINGLON",
+   "oldLast": 20261208,
+   "newFirst": 20261211,
+   "oldIsin": "INE01ZJ01015",
+   "newIsin": ""
   },
   {
    "old": "GFSTEELS",

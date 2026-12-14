@@ -30736,6 +30736,8 @@ Before publishing, `~/stocks-cache/smeE/eps_check.py` keeps an EPS only when the
 
 Read-only re-scan of the daily job's 149 files (`~/stocks-cache/allfill/smeE_existing_scan.json`): 8,039 cells equal, 35 differ in 11 stocks, and 362 stored columns are ones the strict reader would hold (78 stocks). These have not been page-read and stay UNKNOWN: ARCIL FUSIONCX GREENASIA HEROMOTORS JPL LALITHAA MILKYMIST MPIMANIPAL PRAMODINI SHANKESH ZETWERK.
 
+**Pre-2020 periods outside the Nifty 500 (2026-12-13, user rule 2026-09-27).** `fetch_new_listing_financials.py` now ends every stock with `drop_pre2020()`: a period ending before 2020-03-31 is left out unless the symbol was in the point-in-time Nifty 500 (`scripts/indices_history.json`, last snapshot at or before the period end). It runs after the prospectus read, the annual reports, the hand reads and the hand run's fill-only merge, so none of them can bring one back. Same day: 396 figures in 11 files removed (SWARAJ con 2019 balance sheet and FY19 P&L/cash flow; ATALREAL, DESTINY, KOTYARK, KSOLVES, PARTYPP, SIDDHIKA, SPRL, SUDARSHAN; 11MGEL29 and VCL held only pre-2020 periods, so their files were deleted) and 17 pre-2020 records taken out of `scripts/ipo_fin_reads.json`. None of the 11 was ever a Nifty 500 member.
+
 ## §233 — Market cap ON a past date: per-quarter exact caps for the All Picks rewind (2026-11-03, user: "Yes, use that day's")
 
 **Ask.** All Picks' "All qualifying at rebalance" strip showed a rewound date's cap as that day's price × TODAY's share count.
@@ -31860,3 +31862,58 @@ reads: index members missing, cells not filled, cells that differ from another r
 and "nothing was changed"; tapping it opens the issue. No secret → skipped with a log line; a failed push is a warning and
 never fails the run; the topic is never printed (public logs). To send it on demand: run the workflow by hand with
 `push_test` ticked (`gh workflow run xcheck.yml -f push_test=true`). Local preview: `--dry-run` prints the push text.
+
+## §253 — NSE filings outage: a short NSE-side outage is a warning, a block or long outage stays red (2026-12-13)
+
+**What happened.** On 2026-12-12, from about 04:50 to 11:50 UTC, NSE's `integrated-filing-results` API sent back an HTML page
+instead of data to every transport we use: urllib, curl_cffi, and the Cloudflare Worker. The Worker answers 502 only when
+NSE itself fails, and Akamai lets the Worker's requests through, so NSE was the problem, not a block on us.
+`update_fundamentals.py` failed LOUD as designed, and "Surface XBRL fetch failure" turned six hourly runs red. Every other step
+still ran and committed. The next good run (12:01 UTC) re-fetched the full 120-day window: +8,713 mainboard and +2,224 SME
+filings. Nothing was lost.
+
+**Rule now.**
+- `update_fundamentals.py` writes `/tmp/nse_outage.txt` (env `NSE_OUTAGE_MARKER`), but only when page 1 of the mainboard fetch
+  died on every transport AND the Worker's last answer was HTTP 5xx.
+- The last step runs `scripts/nse_outage_grace.py`. The run is a **warning, not red,** when the marker exists AND the current
+  streak of failed fetches began less than `NSE_OUTAGE_GRACE_H` hours ago (default **12**).
+- The streak is timed from the first failed run after the newest run whose fetch succeeded. In the GitHub API, a run's fetch
+  succeeded when its "Surface XBRL fetch failure" step shows `skipped`. Don't use the fetch step's own conclusion: it shows
+  `success` even on failure because of continue-on-error.
+- Season-guard skips don't count, so an off-season gap or a weekend is not counted as outage time.
+- These stay **red**:
+  - no marker (a block on our runners, a Worker 403, any other error);
+  - an outage past 12 h;
+  - no good fetch in the last 100 runs;
+  - any error while reading the run history.
+
+**Verified before shipping:**
+- Forced-failure simulation of `update_fundamentals.py` (urllib served HTML, cffi missing):
+  - Worker 502 wrote the marker, exit 1.
+  - Worker 403 wrote no marker, exit 1.
+- Replay of the real 2026-12-12 run history: all six runs became warnings (outage 0.0 → 7.0 h).
+- The same replay with grace 5 h went red at 7.0 h.
+- No marker → red.
+- A history lookup against a bad repo → red.
+
+## §254 — BSE result broadcast times: every request was refused 403 since ~29-Sep-2026; the Referer was the cause (2026-12-13)
+
+**What happened.** The step "Fetch BSE broadcast times for results-page filing days" (`fetch_filing_times.py --result-dates`)
+asks BSE's `AnnSubCategoryGetData` API for each results-page filing day. That step is allowed to fail, with a warning only.
+From about 29 Sep 2026 every request got HTTP 403, so `scripts/result_times_cache.json.gz` stopped growing at
+**20260928** (918 days stored). The 99 days still to fetch were left without a broadcast time, so for those quarters the
+results page fell back to the filing day for the reaction bar (§193). That covers the whole Sep-2026 results season. The
+runs stayed green because of the `|| echo ::warning::`, so the failure went unnoticed.
+
+**Cause, measured 2026-12-13 from this Mac.** Same headers (§181), same URL:
+- `Referer: https://www.bseindia.com/corporates/ann.html` → **403**;
+- `Referer: https://www.bseindia.com/` → **200** with data.
+
+**Fix:**
+- `_req()` in `fetch_filing_times.py` now defaults to the home-page Referer. So does the one-off copy in
+  `scripts/_staleness_fix/fetch_and_match.py`.
+- No other script sends that Referer. `bse_ann_summary_read.py` only stores the page as a display link.
+- Pagination re-checked: 13 Nov 2026 has BSE ROWCNT 665, and we read 645 distinct scrips because one scrip can file twice.
+
+**Lesson.** A step whose failure is only a warning can stay broken for months. When a "failed this run: N" count equals the
+number of days attempted, treat it as a real outage.
