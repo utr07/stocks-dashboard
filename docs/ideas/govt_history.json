@@ -401,11 +401,19 @@
    "final": true
   },
   "2026-12-14": {
-   "scanned": 41,
+   "scanned": 54,
+   "kept": 0,
+   "unmapped": 3,
+   "opened": 9,
+   "read_at": "2026-12-16 18:57 IST",
+   "final": true
+  },
+  "2026-12-16": {
+   "scanned": 43,
    "kept": 0,
    "unmapped": 1,
-   "opened": 5,
-   "read_at": "2026-12-14 18:57 IST",
+   "opened": 3,
+   "read_at": "2026-12-16 18:57 IST",
    "final": false
   }
  },
@@ -4241,9 +4249,101 @@
    "body_mentions": [],
    "date": "2026-12-14",
    "unmapped": true
+  },
+  "2349525": {
+   "prid": "2349525",
+   "ministry": "Ministry of Power",
+   "title": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525",
+   "outlay_cr": 1000.0,
+   "mandate": false,
+   "why": {
+    "verb": "Awards",
+    "amount_text": "₹1,000 crore",
+    "amount_in": "body",
+    "mandate": null,
+    "theme_in": null
+   },
+   "body_mentions": [],
+   "date": "2026-12-14",
+   "unmapped": true
+  },
+  "2349542": {
+   "prid": "2349542",
+   "ministry": "Ministry of Finance",
+   "title": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-Budget Consultation meeting with States and UTs (with Legislature), in New Delhi, today",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349542",
+   "outlay_cr": 612000.0,
+   "mandate": false,
+   "why": {
+    "verb": "Budget",
+    "amount_text": "₹6.12 lakh crore",
+    "amount_in": "body",
+    "mandate": null,
+    "theme_in": null
+   },
+   "body_mentions": [],
+   "date": "2026-12-14",
+   "unmapped": true
+  },
+  "2349688": {
+   "prid": "2349688",
+   "ministry": "Ministry of Micro,Small & Medium Enterprises",
+   "title": "PM Vishwakarma Scheme- A Catalyst for Socio-Economic empowerment of Traditional Artisans & Crafts",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349688",
+   "outlay_cr": 13000.0,
+   "mandate": false,
+   "why": {
+    "verb": "Scheme",
+    "amount_text": "Rs. 13,000 crores",
+    "amount_in": "body",
+    "mandate": null,
+    "theme_in": null
+   },
+   "body_mentions": [],
+   "date": "2026-12-15",
+   "unmapped": true
+  },
+  "2349940": {
+   "prid": "2349940",
+   "ministry": "Ministry of Chemicals and Fertilizers - Department of Pharmaceuticals",
+   "title": "Department of Pharmaceuticals to Host Mumbai Forum on Leveraging PLI-MD 2.0 for Strengthening India's Medical Device Manufacturing Ecosystem",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349940",
+   "outlay_cr": null,
+   "mandate": true,
+   "why": {
+    "verb": "PLI",
+    "amount_text": null,
+    "amount_in": null,
+    "mandate": "PLI",
+    "theme_in": null
+   },
+   "body_mentions": [],
+   "date": "2026-12-15",
+   "unmapped": true
+  },
+  "2350270": {
+   "prid": "2350270",
+   "ministry": "Ministry of Petroleum & Natural Gas",
+   "title": "GOBARdhan Scheme attracts investment of ₹5,000 crore",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350270",
+   "outlay_cr": 5000.0,
+   "mandate": false,
+   "why": {
+    "verb": "Scheme",
+    "amount_text": "₹5,000 crore",
+    "amount_in": "title",
+    "mandate": null,
+    "theme_in": null
+   },
+   "body_mentions": [
+    "Ethanol, biofuel and compressed bio-gas"
+   ],
+   "date": "2026-12-16",
+   "unmapped": true
   }
  },
- "built": "2026-12-14 18:57 IST",
+ "built": "2026-12-16 18:57 IST",
  "source": "Press Information Bureau, English releases, one listing per day (allRel.aspx date picker)",
  "unread_days": [],
  "keep_days": 120

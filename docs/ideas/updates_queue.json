@@ -1,8 +1,10 @@
 {
- "built": "2026-12-14 19:51 IST",
+ "built": "2026-12-16 20:02 IST",
  "second_reader_days": 7,
  "second_reader_misses": 1,
- "second_reader_problems": [],
+ "second_reader_problems": [
+  "BSE daily list 2026-12-16 incomplete"
+ ],
  "ideas": [
   {
    "id": "2026-09-22-MODISONLTD",
@@ -12,11 +14,33 @@
    "nse": "MODISONLTD",
    "since": "2026-09-22",
    "status": "complete",
-   "n": 20,
-   "n_substantive": 17,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 22,
+   "n_substantive": 19,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:d7781983-d66d-4343-9f87-36ef3f9dafc2",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "headline": "Pursuant to Regulation 30 read with Para A(15)(a)(i) of Part A of Schedule Il of the SEBI\r\n(Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you\r\nthat ....",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fa65e0ff-37c2-4cf1-bc3e-176fdda86c4d.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/MODISNME_15122026125727_Intimation_Investor_Meeting.pdf",
+     "date": "2026-12-15",
+     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "headline": "MODISON LIMITED has informed the Exchange about Schedule of meet",
+     "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/MODISNME_15122026125727_Intimation_Investor_Meeting.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:8db2f461-90ca-4cf3-aee1-2c77a564b607",
@@ -247,11 +271,22 @@
    "nse": "",
    "since": "2026-09-22",
    "status": "complete",
-   "n": 30,
-   "n_substantive": 27,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 31,
+   "n_substantive": 28,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:23a40c97-46d4-4848-80b7-d003fd4f8bfd",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+     "headline": "Intimation of enhancement of existing contract awarded by North Bihar power Distribution Company Limited worth Rs. 80.93 Crore.",
+     "category": "Others",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c9c2b8a-ee39-45c2-9186-819537191193.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:24e8193e-9ad6-41cb-9527-40f4215acb25",
@@ -592,11 +627,33 @@
    "nse": "BHAGYANGR",
    "since": "2026-09-23",
    "status": "complete",
-   "n": 71,
+   "n": 73,
    "n_substantive": 57,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:fbc47ffa-ff92-4099-a359-0f2e996b32c3",
+     "date": "2026-12-16",
+     "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+     "headline": "Intimation of Newspaper Advertisement Regarding Special Window for Transfer and Dematerialization of Physical Securities.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/29007e09-7255-44e8-b55d-06643c8320c0.pdf",
+     "routine": true,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/BHAGYANGR_16122026184200_BIL_Specialwindow.pdf",
+     "date": "2026-12-16",
+     "subject": "Copy of Newspaper Publication",
+     "headline": "Bhagyanagar India Limited has informed the Exchange about Intimation of Newspaper Advertisement regarding special window for transfer and dematerialization of physical securities",
+     "category": "Copy of Newspaper Publication",
+     "pdf": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_16122026184200_BIL_Specialwindow.pdf",
+     "routine": true,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:91e774b4-165b-4f91-839b-965a74c62137",
@@ -1391,7 +1448,7 @@
    "n": 39,
    "n_substantive": 29,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -1832,11 +1889,33 @@
    "nse": "VASCONEQ",
    "since": "2026-09-25",
    "status": "complete",
-   "n": 40,
-   "n_substantive": 33,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 42,
+   "n_substantive": 35,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:5c94c7e8-b198-4c7b-80d9-6cead7e5fec5",
+     "date": "2026-12-15",
+     "subject": "Announcement Under Regulation 30 (LODR) - Incorporation Of Vascon Warehousing Private Limited, A Subsidiary Of Vascon Engineers Limited",
+     "headline": "Incorporation of Vascon Warehousing Private Limited, a subsidiary of Vascon Engineers Limited",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72cb76a8-d632-4915-907a-2871c68e5dd9.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/VASCONEQ_15122026214351_15122026AcquisitionofVasconWarehousingPvtLtd_Sd.pdf",
+     "date": "2026-12-15",
+     "subject": "General Updates",
+     "headline": "Incorporation of Vascon Warehousing Private Limited, a Subsidiary of Vascon Engineers Limited",
+     "category": "General Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/VASCONEQ_15122026214351_15122026AcquisitionofVasconWarehousingPvtLtd_Sd.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:0dac9ce1-46e2-4fd3-b0d9-19c79903ec55",
@@ -2290,7 +2369,7 @@
    "n": 24,
    "n_substantive": 20,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -2569,7 +2648,7 @@
    "n": 14,
    "n_substantive": 12,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -2738,7 +2817,7 @@
    "n": 13,
    "n_substantive": 12,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -2896,7 +2975,7 @@
    "n": 7,
    "n_substantive": 4,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -2987,8 +3066,8 @@
    "status": "complete",
    "n": 32,
    "n_substantive": 31,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -2999,7 +3078,7 @@
      "category": "Disclosure of material issue",
      "pdf": "https://nsearchives.nseindia.in/corporate/KORE_12122026162532_Re-classification_of_Promoter_12122026Signed.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -3355,7 +3434,7 @@
    "n": 16,
    "n_substantive": 15,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -3545,13 +3624,13 @@
    "status": "complete",
    "n": 22,
    "n_substantive": 22,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
      "key": "nseca:16-Dec-2026|BONUS 1:1",
-     "date": "2026-12-14",
+     "date": "2026-12-16",
      "subject": "Corporate action: BONUS 1:1 (ex 16-Dec-2026, record 16-Dec-2026)",
      "headline": "",
      "category": "Corporate action",
@@ -3568,7 +3647,7 @@
      "category": "Clarification - Financial Results",
      "pdf": "https://nsearchives.nseindia.in/corporate/-",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -3803,7 +3882,7 @@
    "n": 37,
    "n_substantive": 32,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -4222,11 +4301,22 @@
    "nse": "",
    "since": "2026-09-28",
    "status": "complete",
-   "n": 20,
-   "n_substantive": 19,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 21,
+   "n_substantive": 20,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:e632003d-865b-4187-9e16-98c9b179ab80",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "headline": "Pursuant to the Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform you that one on one Investor/Analyst meeting has been scheduled with the Family Office.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5875bc8c-0044-4253-9660-17d0d1b33f57.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:a9218864-13e1-4f63-820a-6381d0db027c",
@@ -4460,7 +4550,7 @@
    "n": 40,
    "n_substantive": 36,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -4912,11 +5002,22 @@
    "nse": "GPECO",
    "since": "2026-09-28",
    "status": "complete",
-   "n": 26,
-   "n_substantive": 25,
+   "n": 27,
+   "n_substantive": 26,
    "n_new": 1,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/GPECO_15122026113552_Consolidated_Order_December_15_2026.pdf",
+     "date": "2026-12-15",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "GP Eco Solutions India Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/GPECO_15122026113552_Consolidated_Order_December_15_2026.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "NSE",
      "key": "nse:https://nsearchives.nseindia.in/corporate/GPECO_14122026133612_Order_December_14_2026.pdf",
@@ -4926,7 +5027,7 @@
      "category": "Bagging/Receiving of orders/contracts",
      "pdf": "https://nsearchives.nseindia.in/corporate/GPECO_14122026133612_Order_December_14_2026.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -5216,7 +5317,7 @@
    "n": 22,
    "n_substantive": 18,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -5470,11 +5571,22 @@
    "nse": "",
    "since": "2026-09-28",
    "status": "complete",
-   "n": 22,
-   "n_substantive": 19,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 23,
+   "n_substantive": 20,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:7977ed1a-2a58-4c0b-80f2-d3f92cc56fd8",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "headline": "Intimation of Analyst/Investor Meeting to be held on 18th December, 2026 with Mehta Prasun Exponentials LLP.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce6ffa50-5273-4bcc-8d60-de0e41c1d949.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:a0c14fc4-88a7-4b52-9a2a-1d6551584f66",
@@ -5727,11 +5839,22 @@
    "nse": "",
    "since": "2026-09-29",
    "status": "complete",
-   "n": 14,
-   "n_substantive": 10,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 15,
+   "n_substantive": 11,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:97bfa839-bf2e-49c9-8c23-a6d3fb24a814",
+     "date": "2026-12-16",
+     "subject": "Announcement Regarding Closure Of Showroom In Vadodara.",
+     "headline": "Intimation regarding closure of showroom in Vadodara.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3caa4f54-6516-4ea5-86c0-807bf8784e65.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:743b2bee-8433-47c2-acc5-0adbf17c3306",
@@ -5899,7 +6022,7 @@
    "n": 17,
    "n_substantive": 11,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -6101,7 +6224,7 @@
    "n": 47,
    "n_substantive": 39,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -6633,7 +6756,7 @@
    "n": 50,
    "n_substantive": 47,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -7198,7 +7321,7 @@
    "n": 39,
    "n_substantive": 35,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -7642,7 +7765,7 @@
    "n": 21,
    "n_substantive": 14,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -7653,7 +7776,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/edac29c1-0657-4d5e-86b6-502d1d135909.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -7664,7 +7787,7 @@
      "category": "Copy of Newspaper Publication",
      "pdf": "https://nsearchives.nseindia.in/corporate/MANAKSTEEL_12122026130137_MSLIntimationNewspaperPublicationsigned.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -7887,8 +8010,8 @@
    "status": "complete",
    "n": 31,
    "n_substantive": 29,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -7899,7 +8022,7 @@
      "category": "Clarification - Financial Results",
      "pdf": "-",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -8244,7 +8367,7 @@
    "n": 38,
    "n_substantive": 36,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -8677,7 +8800,7 @@
    "n": 15,
    "n_substantive": 13,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -8857,7 +8980,7 @@
    "n": 34,
    "n_substantive": 26,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -8868,7 +8991,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9b66412-7f15-4fe9-b440-aee3f98565d7.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -8879,7 +9002,7 @@
      "category": "Copy of Newspaper Publication",
      "pdf": "https://nsearchives.nseindia.in/corporate/HARRMALAYA_11122026152540_ForuploadingNEWS_SD.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -9245,8 +9368,8 @@
    "status": "complete",
    "n": 37,
    "n_substantive": 35,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -9257,7 +9380,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/10fe8301-fd10-4956-8f25-7a8bdf18fcce.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -9268,7 +9391,7 @@
      "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/PARAGMILK_11122026204706_Intimation.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -9665,11 +9788,33 @@
    "nse": "OMPOWER",
    "since": "2026-10-06",
    "status": "complete",
-   "n": 44,
-   "n_substantive": 41,
+   "n": 46,
+   "n_substantive": 43,
    "n_new": 2,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:806b7cbc-af07-4df6-9afb-841acc98c09b",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "headline": "Intimation of receipt of order",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d61a2002-7dd1-4ca0-97ee-3bcd1543c423.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/OMPOWER_15122026112921_V0_Intimation_receipt_of_order.pdf",
+     "date": "2026-12-15",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "Om Power Transmission Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/OMPOWER_15122026112921_V0_Intimation_receipt_of_order.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:8f450e51-bbb2-40e3-90c0-cd4440c52caf",
@@ -9679,7 +9824,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4ec7b5f-7976-4d14-8bb4-d7c7436829ae.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -9690,7 +9835,7 @@
      "category": "Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/OMPOWER_14122026141455_Intimation_Reg_7.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -10166,8 +10311,8 @@
    "status": "complete",
    "n": 64,
    "n_substantive": 55,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -10178,7 +10323,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a46f7702-0324-48e0-8257-5b67fcba351b.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -10189,7 +10334,7 @@
      "category": "Press Release",
      "pdf": "https://nsearchives.nseindia.in/corporate/VEEGALAND_14122026170542_Press_Release_Sarovar_SD.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -10883,11 +11028,22 @@
    "nse": "",
    "since": "2026-10-07",
    "status": "complete",
-   "n": 14,
-   "n_substantive": 13,
+   "n": 15,
+   "n_substantive": 14,
    "n_new": 1,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:fd0553b8-9d0c-4761-a642-fd7690d20c9f",
+     "date": "2026-12-16",
+     "subject": "Announcement Under Regulation 30 Regarding Imposition Of Fine.",
+     "headline": "Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\") - Imposition ....",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f37612b4-e1cf-4ac3-b269-ad19510cafe1.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:da8a82c3-2fc6-42d3-831e-00b6dd2a2cb0",
@@ -10897,7 +11053,7 @@
      "category": "Result",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7c40121-a8f6-45e4-94c0-063552205fe8.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -11055,7 +11211,7 @@
    "n": 51,
    "n_substantive": 47,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -11631,7 +11787,7 @@
    "n": 11,
    "n_substantive": 10,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -11767,7 +11923,7 @@
    "n": 18,
    "n_substantive": 17,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -11980,7 +12136,7 @@
    "n": 27,
    "n_substantive": 25,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -12292,7 +12448,7 @@
    "n": 34,
    "n_substantive": 32,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -12678,11 +12834,33 @@
    "nse": "EIEL",
    "since": "2026-10-11",
    "status": "complete",
-   "n": 44,
-   "n_substantive": 42,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 46,
+   "n_substantive": 44,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:5e9ab4e0-293f-40e2-a089-fda741f75c24",
+     "date": "2026-12-16",
+     "subject": "Disposal Of GST Appeal",
+     "headline": "Disposal of GST Appeal in favour of the Company",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ea033dd9-527f-45a5-8276-49c2ea98967b.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/ENVIRO_16122026160026_GST_appeal_intimation.pdf",
+     "date": "2026-12-16",
+     "subject": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+     "headline": "Enviro Infra Engineers Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+     "category": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+     "pdf": "https://nsearchives.nseindia.in/corporate/ENVIRO_16122026160026_GST_appeal_intimation.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:ccb16633-adc5-4b28-9bd9-a0e66fc1e04c",
@@ -13177,11 +13355,22 @@
    "nse": "PARTH",
    "since": "2026-10-11",
    "status": "complete",
-   "n": 15,
-   "n_substantive": 15,
+   "n": 16,
+   "n_substantive": 16,
    "n_new": 1,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/PARTH_16122026102451_Cover_letter_Intimation_of_new_order_signed.pdf",
+     "date": "2026-12-16",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "Parth Electricals & Engineering Limited has informed the Exchange about Receiving of orders",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/PARTH_16122026102451_Cover_letter_Intimation_of_new_order_signed.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "NSE",
      "key": "nse:https://nsearchives.nseindia.in/corporate/-",
@@ -13191,7 +13380,7 @@
      "category": "Clarification - Financial Results",
      "pdf": "https://nsearchives.nseindia.in/corporate/-",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -13360,7 +13549,7 @@
    "n": 27,
    "n_substantive": 25,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -13669,11 +13858,44 @@
    "nse": "SUPREMEPWR",
    "since": "2026-10-11",
    "status": "complete",
-   "n": 20,
-   "n_substantive": 20,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 23,
+   "n_substantive": 23,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/SPEL_16122026140115_Intimationbaggingoforder.pdf",
+     "date": "2026-12-16",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "Supreme Power Equipment Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/SPEL_16122026140115_Intimationbaggingoforder.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/SPEL_14122026195625_Intimation_of_AnalystsInvestorsMeeting.pdf",
+     "date": "2026-12-14",
+     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "headline": "Supreme Power Equipment Limited has informed the Exchange about Schedule of meet",
+     "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/SPEL_14122026195625_Intimation_of_AnalystsInvestorsMeeting.pdf",
+     "routine": false,
+     "new": false
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/SPEL_14122026195638_Intimation_of_AnalystsInvestorsMeeting.pdf",
+     "date": "2026-12-14",
+     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "headline": "Supreme Power Equipment Limited has informed the Exchange about Schedule of meet",
+     "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/SPEL_14122026195638_Intimation_of_AnalystsInvestorsMeeting.pdf",
+     "routine": false,
+     "new": false
+    },
     {
      "exchange": "NSE",
      "key": "nse:https://nsearchives.nseindia.in/corporate/SPEL_18112026153158_Intimationbaggingoforder.pdf",
@@ -13907,7 +14129,7 @@
    "n": 48,
    "n_substantive": 45,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -14447,11 +14669,55 @@
    "nse": "CEIGALL",
    "since": "2026-10-11",
    "status": "complete",
-   "n": 71,
-   "n_substantive": 65,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 75,
+   "n_substantive": 69,
+   "n_new": 4,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:5043f397-3862-4fd2-801b-cf8391bd0ca9",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "headline": "The press release titled 'Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra, Takes Aggregate Commissioned Capacity to 33 MW'.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0e2ee5f4-b8a6-417e-87bf-2b9700a61a49.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:e9043e21-6261-4ea9-ae15-db7692174a01",
+     "date": "2026-12-15",
+     "subject": "Update On Project",
+     "headline": "Commissioning of 23 MW out of 190 MW Solar Power Project.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9077be74-c5c7-4f08-b330-d931c8342ff2.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/ceigall_15122026105251_Intimation_MH1_15122026.pdf",
+     "date": "2026-12-15",
+     "subject": "Press Release",
+     "headline": "Ceigall India Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"\"Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra, Takes Aggregate Commissioned Capacity to 33 MW\".\".",
+     "category": "Press Release",
+     "pdf": "https://nsearchives.nseindia.in/corporate/ceigall_15122026105251_Intimation_MH1_15122026.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/ceigall_15122026105055_Intimation_MH1_15122026.pdf",
+     "date": "2026-12-15",
+     "subject": "General Updates",
+     "headline": "Ceigall India Limited has informed the Exchange about General Updates",
+     "category": "General Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/ceigall_15122026105055_Intimation_MH1_15122026.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:929d52fd-a783-440d-a026-e306702f78d9",
@@ -15246,7 +15512,7 @@
    "n": 54,
    "n_substantive": 52,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -15852,11 +16118,55 @@
    "nse": "ADVAIT",
    "since": "2026-10-11",
    "status": "complete",
-   "n": 35,
-   "n_substantive": 35,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 39,
+   "n_substantive": 39,
+   "n_new": 4,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:e12d023c-4146-49be-a2c8-f679c8876915",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+     "headline": "Order received from Ducab Aluminium Company LLC.",
+     "category": "Others",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ba621d9-f62a-4b27-a041-5014825c1a76.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:83474c91-e82b-468c-8420-75eae5f17062",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+     "headline": "Order received from Ducab Aluminium Company LLC.",
+     "category": "Others",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5b206bf-a55a-4c1d-9cba-d2998a609950.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133735_SEintimation_129519_Ducab_s.pdf",
+     "date": "2026-12-15",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "Advait Energy Transitions Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133735_SEintimation_129519_Ducab_s.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133539_SEintimation_129520_Ducab_s.pdf",
+     "date": "2026-12-15",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "Advait Energy Transitions Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+     "category": "Bagging/Receiving of orders/contracts",
+     "pdf": "https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133539_SEintimation_129520_Ducab_s.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:8372e85a-8931-4c9e-87f8-f9bf3dbd7e0c",
@@ -16255,7 +16565,7 @@
    "n": 2,
    "n_substantive": 2,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -16292,7 +16602,7 @@
    "n": 16,
    "n_substantive": 15,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -16483,7 +16793,7 @@
    "n": 14,
    "n_substantive": 10,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -16652,7 +16962,7 @@
    "n": 31,
    "n_substantive": 27,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -17007,8 +17317,8 @@
    "status": "complete",
    "n": 40,
    "n_substantive": 38,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -17019,7 +17329,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8c23d7f2-5497-4093-b28f-90bd0e80ba82.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -17030,7 +17340,7 @@
      "category": "Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/MOREPENLAB_11122026164040_SEIntimation11122026V1.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -17463,7 +17773,7 @@
    "n": 35,
    "n_substantive": 33,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -17863,7 +18173,7 @@
    "n": 11,
    "n_substantive": 10,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -17998,8 +18308,8 @@
    "status": "complete",
    "n": 19,
    "n_substantive": 18,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -18010,7 +18320,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1eeeaa2-c8c8-4b34-8b8f-766f36733dbc.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -18223,7 +18533,7 @@
    "n": 33,
    "n_substantive": 31,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -18601,7 +18911,7 @@
    "n": 18,
    "n_substantive": 17,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -18814,7 +19124,7 @@
    "n": 9,
    "n_substantive": 7,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -18925,11 +19235,33 @@
    "nse": "TINNARUBR",
    "since": "2026-10-22",
    "status": "complete",
-   "n": 24,
-   "n_substantive": 22,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 26,
+   "n_substantive": 24,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:de25c88e-984a-4569-b9ba-4e12f0132362",
+     "date": "2026-12-16",
+     "subject": "Announcement Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+     "headline": "Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about the additional investment in Tinna Rubber Chile SpA, Santiago, Republic of Chile, Wholly owned subsidiary.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/061c354f-0970-463b-8927-e2bb1415d6ad.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/TINNARUBBER_16122026113307_TRIL_SEIntimation_Chile_Investment_16Dec2026.pdf",
+     "date": "2026-12-16",
+     "subject": "General Updates",
+     "headline": "Tinna Rubber and Infrastructure Limited has informed the Stock Exchange about the additional investment in Tinna Rubber Chile SpA, Santiago, Republic of Chile, Wholly owned subsidiary.",
+     "category": "General Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/TINNARUBBER_16122026113307_TRIL_SEIntimation_Chile_Investment_16Dec2026.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:f8f9fd76-c20f-43a3-a011-a663dff39b21",
@@ -19206,8 +19538,8 @@
    "status": "complete",
    "n": 9,
    "n_substantive": 9,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -19218,7 +19550,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2dac2a9a-2dba-4452-a2f3-0215dd617375.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -19229,7 +19561,7 @@
      "category": "Others",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ed13cf7e-677f-4243-beb4-a6b38682d32d.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -19321,7 +19653,7 @@
    "n": 15,
    "n_substantive": 13,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -19500,8 +19832,8 @@
    "status": "complete",
    "n": 18,
    "n_substantive": 16,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -19512,7 +19844,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4dcde028-cd84-47e7-8ad1-41b98aaf9bb3.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -19523,7 +19855,7 @@
      "category": "General Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/SELAN_11122026193554_Reg30.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -19714,7 +20046,7 @@
    "n": 24,
    "n_substantive": 20,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -19992,8 +20324,8 @@
    "status": "SUSPECT - daily-feed second reader found NSE filing 2026-12-14 'Press Release' that the per-company read missed",
    "n": 15,
    "n_substantive": 14,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -20005,7 +20337,7 @@
      "pdf": "https://nsearchives.nseindia.in/corporate/VEEFIN_14122026095729_Final_Upload.pdf",
      "found_by": "daily-feed",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -20016,7 +20348,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4439ef89-7bff-40d0-9b25-8d7f0fcc005b.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -20174,7 +20506,7 @@
    "n": 11,
    "n_substantive": 11,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -20310,7 +20642,7 @@
    "n": 22,
    "n_substantive": 18,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -20564,11 +20896,55 @@
    "nse": "BHAGERIA",
    "since": "2026-10-28",
    "status": "complete",
-   "n": 9,
-   "n_substantive": 7,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 13,
+   "n_substantive": 9,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:cfd3869f-d92c-48a5-8869-d11664ed212b",
+     "date": "2026-12-16",
+     "subject": "Closure of Trading Window",
+     "headline": "We hereby informed that the Trading window for dealing in Securities of the Company shall remain closed for all designated person of the Company and their immediate relative from January ....",
+     "category": "Insider Trading / SAST",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe7af1a2-352e-4dfe-bc93-3a3345ccd754.pdf",
+     "routine": true,
+     "new": true
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:165c4856-e5be-442e-99af-d42dcdaadd2d",
+     "date": "2026-12-16",
+     "subject": "Announcement Under Regulation 30 (LODR): Update",
+     "headline": "The Company has received a Certificate of GMP Compliance of a manufacturer from the Swedish Medical products agency , Sweden for its API manufacturing facility situated at Vapi, Gujrat.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0c18114-4802-4f88-b7bf-62fc9782cb6c.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/BHAGERIA_16122026145843_Trading_Window_Closure.pdf",
+     "date": "2026-12-16",
+     "subject": "Trading Window",
+     "headline": "Bhageria Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+     "category": "Trading Window",
+     "pdf": "https://nsearchives.nseindia.in/corporate/BHAGERIA_16122026145843_Trading_Window_Closure.pdf",
+     "routine": true,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/BHAGERIA_16122026123038_Sign-Reg_30_PHARMA.pdf",
+     "date": "2026-12-16",
+     "subject": "General Updates",
+     "headline": "Bhageria Industries Limited has informed the Exchange about General Updates",
+     "category": "General Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/BHAGERIA_16122026123038_Sign-Reg_30_PHARMA.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:76a36aaf-5e03-405e-b110-d10572ffc2f5",
@@ -20681,7 +21057,7 @@
    "n": 42,
    "n_substantive": 33,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -21158,7 +21534,7 @@
    "n": 5,
    "n_substantive": 4,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -21225,11 +21601,22 @@
    "nse": "",
    "since": "2026-11-02",
    "status": "complete",
-   "n": 10,
-   "n_substantive": 10,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 11,
+   "n_substantive": 11,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:2c057c5a-e616-49dd-8e8f-2a0d84dbb40f",
+     "date": "2026-12-16",
+     "subject": "Intimation Under Regulation 30 Of SEBI (LODR) Regulations, 2015 Regarding Participation In Exhibition 'ACETECH DELHI-2026\"",
+     "headline": "PFA",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9560227-8f8b-41c4-acfb-ee7d73fd498d.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:4fdab718-57cc-4086-9230-1155b52e0546",
@@ -21353,7 +21740,7 @@
    "n": 5,
    "n_substantive": 5,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -21423,7 +21810,7 @@
    "n": 28,
    "n_substantive": 28,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -21746,7 +22133,7 @@
    "n": 30,
    "n_substantive": 28,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -22090,8 +22477,8 @@
    "status": "complete",
    "n": 32,
    "n_substantive": 29,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -22102,7 +22489,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/af000059-5f66-4c29-87db-395ab4231cb2.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -22113,7 +22500,7 @@
      "category": "Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/HIGHWAY123_12122026154917_HIL_InPrinciple_Approval_12122026.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -22458,7 +22845,7 @@
    "n": 11,
    "n_substantive": 10,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -22594,7 +22981,7 @@
    "n": 22,
    "n_substantive": 20,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -22848,11 +23235,33 @@
    "nse": "BODALCHEM",
    "since": "2026-11-06",
    "status": "complete",
-   "n": 9,
-   "n_substantive": 7,
+   "n": 11,
+   "n_substantive": 9,
    "n_new": 2,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:616b266d-a6de-4ecd-baae-33725de94c2e",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Credit Rating",
+     "headline": "Bodal Chemcials Limited herewith resubmit credit rating with reason in delay",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ebb7f343-e22b-4d84-9c01-b7f642fffe24.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/BODALCHEM_15122026134404_BodalChem_15_12_2026_Revise_inti_rating.pdf",
+     "date": "2026-12-15",
+     "subject": "Credit Rating- Others",
+     "headline": "Bodal Chemicals Limited has informed the Exchange about Credit Rating- Others",
+     "category": "Credit Rating- Others",
+     "pdf": "https://nsearchives.nseindia.in/corporate/BODALCHEM_15122026134404_BodalChem_15_12_2026_Revise_inti_rating.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:6a359702-dc92-49c4-b9b9-c9c0780a1bb9",
@@ -22862,7 +23271,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4f1a4bd7-43fb-43a0-be5e-ecef66f00263.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -22873,7 +23282,7 @@
      "category": "Credit Rating",
      "pdf": "https://nsearchives.nseindia.in/corporate/BODALCHEM_14122026192955_BodalChem_Intimation_14_12_2026_Credit_rating.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -22884,7 +23293,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d5b5d234-c93c-41e9-a16e-0c15534b8647.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -22895,7 +23304,7 @@
      "category": "Copy of Newspaper Publication",
      "pdf": "https://nsearchives.nseindia.in/corporate/BODALCHEM_11122026124118_BodalChem_11_12_2026_News_Adv_IEPF.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -22965,7 +23374,7 @@
    "n": 10,
    "n_substantive": 10,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -23090,7 +23499,7 @@
    "n": 11,
    "n_substantive": 9,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -23225,8 +23634,8 @@
    "status": "complete",
    "n": 8,
    "n_substantive": 8,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -23237,7 +23646,7 @@
      "category": "Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/PRIME2025_14122026183042_Final_Intimation.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -23326,11 +23735,33 @@
    "nse": "TEXRAIL",
    "since": "2026-11-11",
    "status": "complete",
-   "n": 29,
-   "n_substantive": 27,
+   "n": 31,
+   "n_substantive": 29,
    "n_new": 2,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:9c03de86-b97b-4f9f-863f-a74f4c540a25",
+     "date": "2026-12-16",
+     "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "headline": "Investor Meet Intimation",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/151c9b34-98dd-416d-9312-e4c27cf96b6f.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/TEXRAIL_16122026103103_TexRailInvestorMeet19122026Signed.pdf",
+     "date": "2026-12-16",
+     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "headline": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
+     "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/TEXRAIL_16122026103103_TexRailInvestorMeet19122026Signed.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:10ad5bae-a9e1-4c29-af6d-933b20a821d6",
@@ -23340,7 +23771,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e3ae01b-402b-4d12-bfa2-25913285b27e.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -23351,7 +23782,7 @@
      "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/TEXRAIL_11122026142423_TexRailInvesotrMeetMumbai11122026Signed.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -23663,7 +24094,7 @@
    "n": 7,
    "n_substantive": 6,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -23755,7 +24186,7 @@
    "n": 14,
    "n_substantive": 12,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -23924,7 +24355,7 @@
    "n": 7,
    "n_substantive": 7,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24016,7 +24447,7 @@
    "n": 3,
    "n_substantive": 3,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24061,11 +24492,33 @@
    "nse": "",
    "since": "2026-11-18",
    "status": "complete",
-   "n": 2,
-   "n_substantive": 2,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 4,
+   "n_substantive": 4,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:cb43416f-bebc-4d9f-a38e-7f01283e2b18",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Resignation of Company Secretary / Compliance Officer",
+     "headline": "Change in Management - Resignation of Company Secretary & Compliance Officer",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a121ea23-4432-4b1d-b36f-8adb02b8b196.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:d0a3596b-6ce0-408b-bcec-aef3504ae626",
+     "date": "2026-12-15",
+     "subject": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "headline": "Change in Management - Resignation of Company Secretary & Compliance Officer",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/16c1c8b7-72c8-4369-b0f5-e0ef40a5b77e.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:b7032b62-f08b-4202-ad58-8575af1bd4f4",
@@ -24101,7 +24554,7 @@
    "n": 4,
    "n_substantive": 4,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24160,7 +24613,7 @@
    "n": 15,
    "n_substantive": 13,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24339,8 +24792,8 @@
    "status": "complete",
    "n": 6,
    "n_substantive": 4,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24351,7 +24804,7 @@
      "category": "AGM/EGM",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3189c75e-8eaa-4da1-8b43-a9d43e7de4ae.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -24362,7 +24815,7 @@
      "category": "AGM/EGM",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a34e0bc4-4225-44a9-9e95-b998848964b1.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -24418,11 +24871,33 @@
    "nse": "",
    "since": "2026-11-19",
    "status": "complete",
-   "n": 8,
-   "n_substantive": 7,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n": 10,
+   "n_substantive": 9,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:2f886f4e-f014-4665-811f-ba987cc49b4d",
+     "date": "2026-12-16",
+     "subject": "Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM Dated 23Rd December 2026)",
+     "headline": "Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Corrigendum to the Notice of Extraordinary General Meeting dated 27th November ....",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ecacd078-198b-4f4e-a069-39ec7dda830d.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:c4553f23-6a28-4cf5-bbda-7f18cd2b9a8d",
+     "date": "2026-12-16",
+     "subject": "Corrigendum To The Notice Of Extraordinary General Meeting Dated 27Th November 2026 (EGM To Be Held On 23Rd December 2026)",
+     "headline": "Corrigendum to the Notice of Extraordinary General Meeting dated 27th November 2026 (EGM to be held on 23rd December 2026)",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/19add764-b705-452d-8d82-6a97ef762753.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:2c1cf1f4-9dc9-47de-bbbd-d9aaf639f82c",
@@ -24432,7 +24907,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e9e3257-0987-48b0-973c-939f79127f4f.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -24523,8 +24998,8 @@
    "status": "complete",
    "n": 13,
    "n_substantive": 11,
-   "n_new": 2,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24535,7 +25010,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b3748da4-347c-4a30-99f9-d929168b149f.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -24546,7 +25021,7 @@
      "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/NDRAUTO_14122026172336_SE_outcome.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -24682,7 +25157,7 @@
    "n": 6,
    "n_substantive": 6,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -24763,7 +25238,7 @@
    "n": 2,
    "n_substantive": 0,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24800,7 +25275,7 @@
    "n": 1,
    "n_substantive": 1,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24826,7 +25301,7 @@
    "n": 0,
    "n_substantive": 0,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": []
   },
   {
@@ -24837,11 +25312,33 @@
    "nse": "CUBEXTUB",
    "since": "2026-11-26",
    "status": "complete",
-   "n": 2,
-   "n_substantive": 2,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 4,
+   "n_substantive": 4,
+   "n_new": 2,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:6be711f3-ab15-4ac2-a035-4f3de5287238",
+     "date": "2026-12-16",
+     "subject": "Board Meeting Intimation for A Proposal For Investment In The Equity Share Capital Of A Company With A View To Acquiring A Controlling Stake Therein, Thereby Making It A Subsidiary Of Cubex Tubings Limited, Subject To Such Approvals As May Be Required.",
+     "headline": "Cubex Tubings Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/12/2026 ,inter alia, to consider and approve a proposal for investment in ....",
+     "category": "Board Meeting",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b49dda8a-7cc7-4487-b513-ba85067c4037.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nsebm:16-Dec-2026 16:32:08|Other business matters",
+     "date": "2026-12-16",
+     "subject": "Board meeting on 19-Dec-2026: Other business matters",
+     "headline": "To consider and approve a proposal for investment in the equity share capital of a company with a view to acquiring a controlling stake therein, thereby making it a subsidiary of Cubex Tubings Limited, subject to such approvals as may be required.",
+     "category": "Board meeting",
+     "pdf": "https://nsearchives.nseindia.in/corporate/CUBEXTUB_16122026163156_Board_Meeting_Intimation__1_.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "BSE",
      "key": "bse:43f28181-3b31-4931-9ac0-ea879c25aacf",
@@ -24876,8 +25373,8 @@
    "status": "complete",
    "n": 3,
    "n_substantive": 3,
-   "n_new": 1,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -24888,7 +25385,7 @@
      "category": "Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/FRESHARA_11122026193743_Updates_Machine_Readable_Results_11122026_signed.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -24925,7 +25422,7 @@
    "n": 2,
    "n_substantive": 0,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24962,7 +25459,7 @@
    "n": 7,
    "n_substantive": 5,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -24973,7 +25470,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f297476b-927d-4f70-8b16-bbb52481171b.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -24984,7 +25481,7 @@
      "category": "Copy of Newspaper Publication",
      "pdf": "https://nsearchives.nseindia.in/corporate/DIAMINES_11122026104012_SE_Newspaper_Notice_signed.pdf",
      "routine": true,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -25051,11 +25548,22 @@
    "nse": "STEELXIND",
    "since": "2026-12-07",
    "status": "complete",
-   "n": 7,
-   "n_substantive": 7,
-   "n_new": 0,
-   "checked": "2026-12-11",
+   "n": 8,
+   "n_substantive": 8,
+   "n_new": 1,
+   "checked": "2026-12-15",
    "items": [
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
+     "date": "2026-12-16",
+     "subject": "Reply to Clarification- Financial results",
+     "headline": "The Exchange had sought clarification from STEEL EXCHANGE INDIA LIMITED for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following:   The response of the Company is enclosed.",
+     "category": "Reply to Clarification- Financial results",
+     "pdf": "https://nsearchives.nseindia.in/corporate/STEELXIND_14122026191058_NSE_Clarification_Letter_on_Financial_Results_09122026.pdf",
+     "routine": false,
+     "new": true
+    },
     {
      "exchange": "NSE",
      "key": "nse:-",
@@ -25146,7 +25654,7 @@
    "n": 1,
    "n_substantive": 1,
    "n_new": 0,
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "BSE",
@@ -25171,8 +25679,8 @@
    "status": "complete",
    "n": 10,
    "n_substantive": 10,
-   "n_new": 10,
-   "checked": "2026-12-11",
+   "n_new": 0,
+   "checked": "2026-12-15",
    "items": [
     {
      "exchange": "NSE",
@@ -25183,7 +25691,7 @@
      "category": "Results",
      "pdf": "https://nsearchives.nseindia.in/corporate/null",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -25194,7 +25702,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9262633-3f17-4809-8738-7855f4ce1d80.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -25205,7 +25713,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ec16f9a5-1db1-4513-b915-05409d105913.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -25216,7 +25724,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4a60dbb3-de80-4de6-89f9-043cabc09a9b.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -25227,7 +25735,7 @@
      "category": "Company Update",
      "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/31e342e6-686f-4143-b21b-616d0dd3b31f.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "BSE",
@@ -25238,7 +25746,7 @@
      "category": "New Listing",
      "pdf": "",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -25249,7 +25757,7 @@
      "category": "General Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/TIERAMET_11122026173707_SEIntimationInvestorMeetingTranscriptQ2FY27.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -25260,7 +25768,7 @@
      "category": "General Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/TIERAMET_11122026172307_TierametSEIntimationInvestorPresentation.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -25271,7 +25779,7 @@
      "category": "General Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/TIERAMET_11122026171450_TierametSEIntimationSHP.pdf",
      "routine": false,
-     "new": true
+     "new": false
     },
     {
      "exchange": "NSE",
@@ -25281,6 +25789,102 @@
      "headline": "Tieramet Limited has informed the Exchange about Unaudited Financial Results For The Quarter And Half Year Ended September 30, 2026",
      "category": "General Updates",
      "pdf": "https://nsearchives.nseindia.in/corporate/TIERAMET_11122026150803_TierametSEIntimationFinancialResultsQ2H12026.pdf",
+     "routine": false,
+     "new": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-EIDB",
+   "name": "East India Drums and Barrels Manufacturing Ltd",
+   "ticker": "523874",
+   "scrip": "523874",
+   "nse": "",
+   "since": "2026-12-14",
+   "status": "complete",
+   "n": 4,
+   "n_substantive": 4,
+   "n_new": 0,
+   "checked": "2026-12-15",
+   "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:71b015a1-0227-4bc3-b6c0-cece1b234bc6",
+     "date": "2026-12-14",
+     "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "headline": "Receipt of Work Order from Indian Army, Ministry of Defence, Government of India - Jhansi",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e68a796-9abd-4168-b221-c5bad8d2a661.pdf",
+     "routine": false,
+     "new": false
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:f51b0549-a51d-4db5-b762-d324c3d5afff",
+     "date": "2026-12-14",
+     "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "headline": "Receipt of Work Order from Indian Army, Ministry of Defence, Government of India- Jalandhar",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/200ee305-716b-4ff9-ad40-79580db2682c.pdf",
+     "routine": false,
+     "new": false
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:6eff3cf5-7a4f-4e03-986e-96879894d210",
+     "date": "2026-12-14",
+     "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "headline": "Receipt of Work Order from India Army, Ministry of Defense, Government of India- Jalandhar",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f9e8ca45-e964-4fd0-9edd-5a39a00217f0.pdf",
+     "routine": false,
+     "new": false
+    },
+    {
+     "exchange": "BSE",
+     "key": "bse:584a5ed0-ce3c-4f95-bde3-1460ba7de150",
+     "date": "2026-12-14",
+     "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
+     "headline": "Receipt of Work Order from Indian Army, Ministry of Defense, Government of India- Jaisalmer",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8a3c8cd2-3afd-4046-a0cf-7ce1875fe4ce.pdf",
+     "routine": false,
+     "new": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-VIDYAWIRES",
+   "name": "Vidya Wires Ltd",
+   "ticker": "VIDYAWIRES",
+   "scrip": "544633",
+   "nse": "VIDYAWIRES",
+   "since": "2026-12-15",
+   "status": "complete",
+   "n": 2,
+   "n_substantive": 2,
+   "n_new": 2,
+   "checked": "2026-12-15",
+   "items": [
+    {
+     "exchange": "BSE",
+     "key": "bse:110e82a4-6b77-4725-add0-eb422e107697",
+     "date": "2026-12-15",
+     "subject": "Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015, Regarding The Commissioning Of A New Continuous Transposed Conductors (CTC) Manufacturing Line And Commencement Of Trial Production.",
+     "headline": "Enclosed herewith is the disclosure submitted to the Stock Exchange under Regulation 30 of SEBI (LODR), 2015, for your information.",
+     "category": "Company Update",
+     "pdf": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/731b9265-af5b-45d0-890c-2114b7c0ae98.pdf",
+     "routine": false,
+     "new": true
+    },
+    {
+     "exchange": "NSE",
+     "key": "nse:https://nsearchives.nseindia.in/corporate/VIDYAWIRESLTD_15122026103709_Submission__15-12-2026.pdf",
+     "date": "2026-12-15",
+     "subject": "General Updates",
+     "headline": "Vidya Wires Limited has informed the Exchange about Regarding The Commissioning Of A New Continuous Transposed Conductors (CTC) Manufacturing Line And Commencement Of Trial Production.",
+     "category": "General Updates",
+     "pdf": "https://nsearchives.nseindia.in/corporate/VIDYAWIRESLTD_15122026103709_Submission__15-12-2026.pdf",
      "routine": false,
      "new": true
     }

@@ -1,57 +1,57 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-17",
  "source": "BSE NS_IndexWeight_SPDJ_ng iname=SMEIPO",
- "updated": "2026-12-15T03:36:25",
+ "updated": "2026-12-17T03:36:22",
  "members": [
   {
    "code": "544844",
    "name": "POOJAA PRECISION ENGG. LIMITED",
    "isin": "INE288301026",
    "sym": "PPEL.BO",
-   "weight": 6.48,
-   "mcap": 2422.22,
-   "ffmcap": 460.22,
-   "close": 1214.45
+   "weight": 6.13,
+   "mcap": 2293.77,
+   "ffmcap": 435.82,
+   "close": 1150.05
   },
   {
    "code": "544657",
    "name": "Pajson Agro India Limited",
    "isin": "INE14LM01012",
    "sym": "PAJSON.BO",
-   "weight": 4.74,
-   "mcap": 886.92,
-   "ffmcap": 337.03,
-   "close": 372.5
+   "weight": 4.77,
+   "mcap": 892.88,
+   "ffmcap": 339.29,
+   "close": 375.0
   },
   {
    "code": "544826",
    "name": "MILLWORKS TECHNOLOGIES LIMITED",
    "isin": "INE1SRC01010",
    "sym": "MILLWORKS.BO",
-   "weight": 3.72,
-   "mcap": 1321.3,
-   "ffmcap": 264.26,
-   "close": 750.1
+   "weight": 3.8,
+   "mcap": 1350.81,
+   "ffmcap": 270.16,
+   "close": 766.85
   },
   {
    "code": "544740",
    "name": "Tipco Engineering India Limite",
    "isin": "INE1U6D01014",
    "sym": "TIPCO.BO",
-   "weight": 2.98,
-   "mcap": 882.33,
-   "ffmcap": 211.76,
-   "close": 424.85
+   "weight": 2.97,
+   "mcap": 879.11,
+   "ffmcap": 210.99,
+   "close": 423.3
   },
   {
    "code": "544681",
    "name": "INDO SMC Limited",
    "isin": "INE0WKY01013",
    "sym": "INDOSMC.BO",
-   "weight": 2.84,
-   "mcap": 747.36,
-   "ffmcap": 201.79,
-   "close": 327.0
+   "weight": 2.83,
+   "mcap": 745.64,
+   "ffmcap": 201.32,
+   "close": 326.25
   },
   {
    "code": "544627",
@@ -59,29 +59,39 @@
    "isin": "INE0VDK01019",
    "sym": "PURPLEWAVE.BO",
    "weight": 2.49,
-   "mcap": 654.29,
-   "ffmcap": 176.66,
-   "close": 707.65
-  },
-  {
-   "code": "544626",
-   "name": "EXATO TECHNOLOGIES LIMITED",
-   "isin": "INE1E4401010",
-   "sym": "EXATO.BO",
-   "weight": 1.98,
-   "mcap": 521.62,
-   "ffmcap": 140.84,
-   "close": 518.25
+   "mcap": 654.62,
+   "ffmcap": 176.75,
+   "close": 708.0
   },
   {
    "code": "544656",
    "name": "HRS ALUGLAZE LIMITED",
    "isin": "INE1E1V01017",
    "sym": "HRS.BO",
-   "weight": 1.98,
-   "mcap": 501.33,
-   "ffmcap": 140.37,
-   "close": 260.0
+   "weight": 1.96,
+   "mcap": 497.48,
+   "ffmcap": 139.29,
+   "close": 258.0
+  },
+  {
+   "code": "544877",
+   "name": "Technocrats Plasma Systems Lim",
+   "isin": "INE19QK01022",
+   "sym": "TECHNOCRAT.BO",
+   "weight": 1.95,
+   "mcap": 730.71,
+   "ffmcap": 138.84,
+   "close": 417.55
+  },
+  {
+   "code": "544626",
+   "name": "EXATO TECHNOLOGIES LIMITED",
+   "isin": "INE1E4401010",
+   "sym": "EXATO.BO",
+   "weight": 1.94,
+   "mcap": 510.7,
+   "ffmcap": 137.89,
+   "close": 507.4
   },
   {
    "code": "544971",
@@ -89,129 +99,129 @@
    "isin": "INE2SO401011",
    "sym": "VANS.BO",
    "weight": 1.9,
-   "mcap": 710.57,
-   "ffmcap": 135.01,
-   "close": 653.1
+   "mcap": 710.3,
+   "ffmcap": 134.96,
+   "close": 652.85
   },
   {
    "code": "544773",
    "name": "Merritronix Limited",
    "isin": "INE1RQS01010",
    "sym": "MRTX.BO",
-   "weight": 1.86,
-   "mcap": 696.78,
-   "ffmcap": 132.39,
-   "close": 398.5
-  },
-  {
-   "code": "544877",
-   "name": "Technocrats Plasma Systems Lim",
-   "isin": "INE19QK01022",
-   "sym": "TECHNOCRAT.BO",
-   "weight": 1.84,
-   "mcap": 689.59,
-   "ffmcap": 131.02,
-   "close": 394.05
-  },
-  {
-   "code": "544765",
-   "name": "Vegorama Punjabi Angithi Limit",
-   "isin": "INE1L3801017",
-   "sym": "VPAL.BO",
-   "weight": 1.76,
-   "mcap": 596.33,
-   "ffmcap": 125.23,
-   "close": 359.0
-  },
-  {
-   "code": "544670",
-   "name": "BAI-KAKAJI POLYMERS LIMITED",
-   "isin": "INE1IJQ01026",
-   "sym": "BAIKAKAJI.BO",
-   "weight": 1.72,
-   "mcap": 469.18,
-   "ffmcap": 121.99,
-   "close": 219.2
+   "weight": 1.82,
+   "mcap": 681.22,
+   "ffmcap": 129.43,
+   "close": 389.6
   },
   {
    "code": "544669",
    "name": "ADMACH SYSTEMS LIMITED",
    "isin": "INE0XLO01010",
    "sym": "ADMACH.BO",
-   "weight": 1.69,
-   "mcap": 444.44,
-   "ffmcap": 120.0,
-   "close": 656.2
+   "weight": 1.72,
+   "mcap": 452.44,
+   "ffmcap": 122.16,
+   "close": 668.0
+  },
+  {
+   "code": "544765",
+   "name": "Vegorama Punjabi Angithi Limit",
+   "isin": "INE1L3801017",
+   "sym": "VPAL.BO",
+   "weight": 1.72,
+   "mcap": 581.39,
+   "ffmcap": 122.09,
+   "close": 350.0
+  },
+  {
+   "code": "544670",
+   "name": "BAI-KAKAJI POLYMERS LIMITED",
+   "isin": "INE1IJQ01026",
+   "sym": "BAIKAKAJI.BO",
+   "weight": 1.7,
+   "mcap": 464.47,
+   "ffmcap": 120.76,
+   "close": 217.0
   },
   {
    "code": "544684",
    "name": "DIGILOGIC SYSTEMS LIMITED",
    "isin": "INE1OOT01028",
    "sym": "DIGILOGIC.BO",
-   "weight": 1.69,
-   "mcap": 520.97,
-   "ffmcap": 119.82,
-   "close": 179.95
+   "weight": 1.68,
+   "mcap": 520.1,
+   "ffmcap": 119.62,
+   "close": 179.65
   },
   {
    "code": "544695",
    "name": "Msafe Equipments Limited",
    "isin": "INE2B5L01011",
    "sym": "MSAFE.BO",
-   "weight": 1.65,
-   "mcap": 452.17,
-   "ffmcap": 117.56,
-   "close": 221.65
+   "weight": 1.66,
+   "mcap": 454.41,
+   "ffmcap": 118.15,
+   "close": 222.75
   },
   {
    "code": "545010",
    "name": "WISCON INDUSTRIES LIMITED",
    "isin": "INE0NZ501012",
    "sym": "WISCON.BO",
-   "weight": 1.34,
-   "mcap": 452.03,
-   "ffmcap": 94.93,
-   "close": 226.15
+   "weight": 1.32,
+   "mcap": 445.73,
+   "ffmcap": 93.6,
+   "close": 223.0
   },
   {
    "code": "544793",
    "name": "Susan Electricals India Limite",
    "isin": "INE2L0V01019",
    "sym": "SUSAN.BO",
-   "weight": 1.23,
-   "mcap": 334.85,
-   "ffmcap": 87.06,
-   "close": 164.7
+   "weight": 1.28,
+   "mcap": 351.01,
+   "ffmcap": 91.26,
+   "close": 172.65
   },
   {
    "code": "544823",
    "name": "DEVSON CATALYST LIMITED",
    "isin": "INE2KRP01017",
    "sym": "DEVSON.BO",
-   "weight": 1.19,
-   "mcap": 443.78,
-   "ffmcap": 84.32,
-   "close": 326.6
+   "weight": 1.2,
+   "mcap": 449.9,
+   "ffmcap": 85.48,
+   "close": 331.1
   },
   {
    "code": "544735",
    "name": "Novus Loyalty Limited",
    "isin": "INE1TFS01019",
    "sym": "NOVUS.BO",
-   "weight": 1.19,
-   "mcap": 326.55,
-   "ffmcap": 84.9,
-   "close": 210.0
+   "weight": 1.2,
+   "mcap": 326.86,
+   "ffmcap": 84.98,
+   "close": 210.2
   },
   {
    "code": "544925",
    "name": "MAHARAJA & SPEEDEX INDIA LIMIT",
    "isin": "INE0SVD01012",
    "sym": "SPEEDEX.BO",
-   "weight": 1.11,
-   "mcap": 414.59,
-   "ffmcap": 78.77,
-   "close": 253.65
+   "weight": 1.08,
+   "mcap": 404.87,
+   "ffmcap": 76.92,
+   "close": 247.7
+  },
+  {
+   "code": "544694",
+   "name": "Accretion Nutraveda Limited",
+   "isin": "INE1KVQ01019",
+   "sym": "ANL.BO",
+   "weight": 1.03,
+   "mcap": 270.31,
+   "ffmcap": 72.98,
+   "close": 373.35
   },
   {
    "code": "544922",
@@ -219,49 +229,29 @@
    "isin": "INE2D0Q01027",
    "sym": "OMG.BO",
    "weight": 1.02,
-   "mcap": 288.91,
-   "ffmcap": 72.23,
-   "close": 85.28
-  },
-  {
-   "code": "544694",
-   "name": "Accretion Nutraveda Limited",
-   "isin": "INE1KVQ01019",
-   "sym": "ANL.BO",
-   "weight": 1.0,
-   "mcap": 264.26,
-   "ffmcap": 71.35,
-   "close": 365.0
-  },
-  {
-   "code": "544682",
-   "name": "GRE Renew Enertech Limited",
-   "isin": "INE0U8P01015",
-   "sym": "GRERENEW.BO",
-   "weight": 0.99,
-   "mcap": 270.04,
-   "ffmcap": 70.21,
-   "close": 189.0
-  },
-  {
-   "code": "544900",
-   "name": "COMPLETE SPORTS AND MANAGEMENT",
-   "isin": "INE2K6801014",
-   "sym": "CSML.BO",
-   "weight": 0.96,
-   "mcap": 359.59,
-   "ffmcap": 68.32,
-   "close": 174.9
+   "mcap": 289.66,
+   "ffmcap": 72.41,
+   "close": 85.5
   },
   {
    "code": "544832",
    "name": "Sotefin Bharat Limited",
    "isin": "INE12Z301012",
    "sym": "SOTEFIN.BO",
-   "weight": 0.96,
-   "mcap": 359.2,
-   "ffmcap": 68.25,
-   "close": 197.8
+   "weight": 1.0,
+   "mcap": 375.19,
+   "ffmcap": 71.29,
+   "close": 206.6
+  },
+  {
+   "code": "544900",
+   "name": "COMPLETE SPORTS AND MANAGEMENT",
+   "isin": "INE2K6801014",
+   "sym": "CSML.BO",
+   "weight": 0.99,
+   "mcap": 370.08,
+   "ffmcap": 70.32,
+   "close": 180.0
   },
   {
    "code": "544924",
@@ -269,109 +259,119 @@
    "isin": "INE1S7M01017",
    "sym": "RAKSAN.BO",
    "weight": 0.95,
-   "mcap": 354.45,
-   "ffmcap": 67.35,
-   "close": 169.65
+   "mcap": 355.18,
+   "ffmcap": 67.48,
+   "close": 170.0
   },
   {
    "code": "544981",
    "name": "Acme India Industries Limited",
    "isin": "INE162701010",
    "sym": "ACMERAIL.BO",
-   "weight": 0.93,
-   "mcap": 346.33,
-   "ffmcap": 65.8,
-   "close": 147.55
+   "weight": 0.89,
+   "mcap": 333.3,
+   "ffmcap": 63.33,
+   "close": 142.0
   },
   {
-   "code": "544741",
-   "name": "Highness Microelectronics Limi",
-   "isin": "INE1KI801019",
-   "sym": "HIGHNESS.BO",
-   "weight": 0.9,
-   "mcap": 182.57,
-   "ffmcap": 63.9,
-   "close": 353.55
-  },
-  {
-   "code": "544809",
-   "name": "ADON AGRO COMMODITIES LIMITED",
-   "isin": "INE1SME01017",
-   "sym": "ADON.BO",
-   "weight": 0.87,
-   "mcap": 227.85,
-   "ffmcap": 61.52,
-   "close": 98.99
+   "code": "544682",
+   "name": "GRE Renew Enertech Limited",
+   "isin": "INE0U8P01015",
+   "sym": "GRERENEW.BO",
+   "weight": 0.89,
+   "mcap": 242.9,
+   "ffmcap": 63.15,
+   "close": 170.0
   },
   {
    "code": "544919",
    "name": "INFRAX RENEWABLE LIMITED",
    "isin": "INE1YC401018",
    "sym": "INFRAX.BO",
+   "weight": 0.88,
+   "mcap": 223.51,
+   "ffmcap": 62.58,
+   "close": 157.0
+  },
+  {
+   "code": "544809",
+   "name": "ADON AGRO COMMODITIES LIMITED",
+   "isin": "INE1SME01017",
+   "sym": "ADON.BO",
    "weight": 0.86,
-   "mcap": 217.45,
-   "ffmcap": 60.89,
-   "close": 152.75
+   "mcap": 227.73,
+   "ffmcap": 61.49,
+   "close": 98.94
   },
   {
-   "code": "544797",
-   "name": "LEAPFROG ENGINEERING SERVICES",
-   "isin": "INE0X6O01027",
-   "sym": "LESL.BO",
-   "weight": 0.82,
-   "mcap": 215.81,
-   "ffmcap": 58.27,
-   "close": 15.22
-  },
-  {
-   "code": "544755",
-   "name": "RECODE STUDIOS LIMITED",
-   "isin": "INE2B6701015",
-   "sym": "RECODE.BO",
-   "weight": 0.82,
-   "mcap": 305.48,
-   "ffmcap": 58.04,
-   "close": 287.0
+   "code": "544741",
+   "name": "Highness Microelectronics Limi",
+   "isin": "INE1KI801019",
+   "sym": "HIGHNESS.BO",
+   "weight": 0.86,
+   "mcap": 175.03,
+   "ffmcap": 61.26,
+   "close": 338.95
   },
   {
    "code": "544623",
    "name": "Mother Nutri Foods Limited",
    "isin": "INE0UH001016",
    "sym": "MNFL.BO",
-   "weight": 0.81,
-   "mcap": 213.53,
-   "ffmcap": 57.65,
-   "close": 170.35
+   "weight": 0.82,
+   "mcap": 215.04,
+   "ffmcap": 58.06,
+   "close": 171.55
   },
   {
-   "code": "544770",
-   "name": "YAASHVI JEWELLERS LIMITED",
-   "isin": "INE1T6L01010",
-   "sym": "YAASHVI.BO",
-   "weight": 0.79,
-   "mcap": 186.0,
-   "ffmcap": 55.8,
-   "close": 105.55
+   "code": "544755",
+   "name": "RECODE STUDIOS LIMITED",
+   "isin": "INE2B6701015",
+   "sym": "RECODE.BO",
+   "weight": 0.8,
+   "mcap": 298.35,
+   "ffmcap": 56.69,
+   "close": 280.3
   },
   {
-   "code": "544840",
-   "name": "SILVERSTORM PARKS AND RESORTS",
-   "isin": "INE1EJ401023",
-   "sym": "SSPRL.BO",
-   "weight": 0.77,
-   "mcap": 272.92,
-   "ffmcap": 54.58,
-   "close": 120.35
+   "code": "544797",
+   "name": "LEAPFROG ENGINEERING SERVICES",
+   "isin": "INE0X6O01027",
+   "sym": "LESL.BO",
+   "weight": 0.78,
+   "mcap": 205.46,
+   "ffmcap": 55.47,
+   "close": 14.49
   },
   {
    "code": "544975",
    "name": "DOVE SOFT LIMITED",
    "isin": "INE0NXJ01016",
    "sym": "DSL.BO",
-   "weight": 0.73,
-   "mcap": 192.66,
-   "ffmcap": 52.02,
-   "close": 79.0
+   "weight": 0.77,
+   "mcap": 203.75,
+   "ffmcap": 55.01,
+   "close": 83.55
+  },
+  {
+   "code": "544770",
+   "name": "YAASHVI JEWELLERS LIMITED",
+   "isin": "INE1T6L01010",
+   "sym": "YAASHVI.BO",
+   "weight": 0.77,
+   "mcap": 183.27,
+   "ffmcap": 54.98,
+   "close": 104.0
+  },
+  {
+   "code": "544840",
+   "name": "SILVERSTORM PARKS AND RESORTS",
+   "isin": "INE1EJ401023",
+   "sym": "SSPRL.BO",
+   "weight": 0.75,
+   "mcap": 265.32,
+   "ffmcap": 53.06,
+   "close": 117.0
   },
   {
    "code": "545021",
@@ -379,39 +379,9 @@
    "isin": "INE1ZSR01011",
    "sym": "JOHNSONCAB.BO",
    "weight": 0.73,
-   "mcap": 274.58,
-   "ffmcap": 52.17,
-   "close": 259.75
-  },
-  {
-   "code": "544687",
-   "name": "Hannah Joseph Hospital Limited",
-   "isin": "INE0JVH01012",
-   "sym": "HANNAH.BO",
-   "weight": 0.7,
-   "mcap": 249.56,
-   "ffmcap": 49.91,
-   "close": 109.95
-  },
-  {
-   "code": "544724",
-   "name": "Elfin Agro India Limited",
-   "isin": "INE1FEW01013",
-   "sym": "ELFIN.BO",
-   "weight": 0.69,
-   "mcap": 180.65,
-   "ffmcap": 48.78,
-   "close": 93.0
-  },
-  {
-   "code": "544707",
-   "name": "Fractal Industries Limited",
-   "isin": "INE1W3Q01011",
-   "sym": "FIL.BO",
-   "weight": 0.69,
-   "mcap": 169.07,
-   "ffmcap": 49.03,
-   "close": 215.4
+   "mcap": 274.85,
+   "ffmcap": 52.22,
+   "close": 260.0
   },
   {
    "code": "544794",
@@ -419,9 +389,49 @@
    "isin": "INE1SEO01013",
    "sym": "HORIZON.BO",
    "weight": 0.69,
-   "mcap": 258.87,
-   "ffmcap": 49.18,
-   "close": 132.65
+   "mcap": 256.62,
+   "ffmcap": 48.76,
+   "close": 131.5
+  },
+  {
+   "code": "544707",
+   "name": "Fractal Industries Limited",
+   "isin": "INE1W3Q01011",
+   "sym": "FIL.BO",
+   "weight": 0.67,
+   "mcap": 164.83,
+   "ffmcap": 47.8,
+   "close": 210.0
+  },
+  {
+   "code": "544998",
+   "name": "Shellz India Limited",
+   "isin": "INE0Z7301016",
+   "sym": "SHELLZ.BO",
+   "weight": 0.67,
+   "mcap": 236.51,
+   "ffmcap": 47.3,
+   "close": 196.0
+  },
+  {
+   "code": "544724",
+   "name": "Elfin Agro India Limited",
+   "isin": "INE1FEW01013",
+   "sym": "ELFIN.BO",
+   "weight": 0.66,
+   "mcap": 174.83,
+   "ffmcap": 47.2,
+   "close": 90.0
+  },
+  {
+   "code": "544687",
+   "name": "Hannah Joseph Hospital Limited",
+   "isin": "INE0JVH01012",
+   "sym": "HANNAH.BO",
+   "weight": 0.66,
+   "mcap": 236.29,
+   "ffmcap": 47.26,
+   "close": 104.1
   },
   {
    "code": "544976",
@@ -429,29 +439,29 @@
    "isin": "INE1IA801011",
    "sym": "OMARA.BO",
    "weight": 0.66,
-   "mcap": 155.22,
-   "ffmcap": 46.56,
-   "close": 356.0
+   "mcap": 156.63,
+   "ffmcap": 46.99,
+   "close": 359.25
   },
   {
-   "code": "544998",
-   "name": "Shellz India Limited",
-   "isin": "INE0Z7301016",
-   "sym": "SHELLZ.BO",
-   "weight": 0.66,
-   "mcap": 234.76,
-   "ffmcap": 46.95,
-   "close": 194.55
+   "code": "544979",
+   "name": "EVERESTIMS TECHNOLOGIES LIMITE",
+   "isin": "INE0YUW01020",
+   "sym": "EIMS.BO",
+   "weight": 0.64,
+   "mcap": 152.07,
+   "ffmcap": 45.62,
+   "close": 70.28
   },
   {
    "code": "544930",
    "name": "INJECTO POLYMERS LIMITED",
    "isin": "INE1JJF01019",
    "sym": "INJECTO.BO",
-   "weight": 0.63,
-   "mcap": 204.8,
-   "ffmcap": 45.06,
-   "close": 98.51
+   "weight": 0.64,
+   "mcap": 206.44,
+   "ffmcap": 45.42,
+   "close": 99.3
   },
   {
    "code": "544895",
@@ -459,69 +469,29 @@
    "isin": "INE1SFA01019",
    "sym": "KWICK.BO",
    "weight": 0.61,
-   "mcap": 229.69,
-   "ffmcap": 43.64,
-   "close": 107.15
-  },
-  {
-   "code": "544979",
-   "name": "EVERESTIMS TECHNOLOGIES LIMITE",
-   "isin": "INE0YUW01020",
-   "sym": "EIMS.BO",
-   "weight": 0.6,
-   "mcap": 142.94,
-   "ffmcap": 42.88,
-   "close": 66.06
-  },
-  {
-   "code": "544710",
-   "name": "ACCORD TRANSFORMER & SWITCHGEA",
-   "isin": "INE132201018",
-   "sym": "ACCORDTS.BO",
-   "weight": 0.58,
-   "mcap": 177.96,
-   "ffmcap": 40.93,
-   "close": 86.5
+   "mcap": 227.33,
+   "ffmcap": 43.19,
+   "close": 106.05
   },
   {
    "code": "544812",
    "name": "Atharva Poly-Plast Limited",
    "isin": "INE226801012",
    "sym": "ATHARVA.BO",
-   "weight": 0.57,
-   "mcap": 214.67,
-   "ffmcap": 40.79,
-   "close": 127.4
+   "weight": 0.6,
+   "mcap": 223.18,
+   "ffmcap": 42.4,
+   "close": 132.45
   },
   {
-   "code": "544964",
-   "name": "Acme Universal Safezone 9 Limi",
-   "isin": "INE1KUL01020",
-   "sym": "ACMEUNIV.BO",
-   "weight": 0.56,
-   "mcap": 210.02,
-   "ffmcap": 39.9,
-   "close": 110.0
-  },
-  {
-   "code": "544811",
-   "name": "KRATIKAL TECH LIMITED",
-   "isin": "INE1L0M01019",
-   "sym": "KRATIKAL.BO",
-   "weight": 0.56,
-   "mcap": 211.31,
-   "ffmcap": 40.15,
-   "close": 190.35
-  },
-  {
-   "code": "545053",
-   "name": "Cloud Interiors Limited",
-   "isin": "INE2P8501025",
-   "sym": "CLOUD.BO",
+   "code": "544710",
+   "name": "ACCORD TRANSFORMER & SWITCHGEA",
+   "isin": "INE132201018",
+   "sym": "ACCORDTS.BO",
    "weight": 0.55,
-   "mcap": 109.0,
-   "ffmcap": 39.24,
-   "close": 59.85
+   "mcap": 171.48,
+   "ffmcap": 39.44,
+   "close": 83.35
   },
   {
    "code": "544668",
@@ -529,9 +499,19 @@
    "isin": "INE0YJA01011",
    "sym": "NANTA.BO",
    "weight": 0.55,
-   "mcap": 139.1,
-   "ffmcap": 38.95,
-   "close": 271.15
+   "mcap": 138.51,
+   "ffmcap": 38.78,
+   "close": 270.0
+  },
+  {
+   "code": "544964",
+   "name": "Acme Universal Safezone 9 Limi",
+   "isin": "INE1KUL01020",
+   "sym": "ACMEUNIV.BO",
+   "weight": 0.54,
+   "mcap": 202.42,
+   "ffmcap": 38.46,
+   "close": 106.02
   },
   {
    "code": "544807",
@@ -539,9 +519,9 @@
    "isin": "INE0RBX01014",
    "sym": "CRAZY.BO",
    "weight": 0.54,
-   "mcap": 122.99,
-   "ffmcap": 38.13,
-   "close": 51.38
+   "mcap": 124.72,
+   "ffmcap": 38.66,
+   "close": 52.1
   },
   {
    "code": "544665",
@@ -559,9 +539,9 @@
    "isin": "INE1FD201014",
    "sym": "VECTRAS.BO",
    "weight": 0.53,
-   "mcap": 198.28,
-   "ffmcap": 37.67,
-   "close": 104.05
+   "mcap": 198.18,
+   "ffmcap": 37.65,
+   "close": 104.0
   },
   {
    "code": "544767",
@@ -574,24 +554,14 @@
    "close": 106.0
   },
   {
-   "code": "544774",
-   "name": "SMR Jewels Limited",
-   "isin": "INE11XK01017",
-   "sym": "SMR.BO",
+   "code": "545053",
+   "name": "Cloud Interiors Limited",
+   "isin": "INE2P8501025",
+   "sym": "CLOUD.BO",
    "weight": 0.52,
-   "mcap": 136.17,
-   "ffmcap": 36.77,
-   "close": 73.0
-  },
-  {
-   "code": "544641",
-   "name": "K. V. TOYS INDIA LIMITED",
-   "isin": "INE1IE301018",
-   "sym": "KVTOYS.BO",
-   "weight": 0.51,
-   "mcap": 134.39,
-   "ffmcap": 36.29,
-   "close": 214.0
+   "mcap": 103.55,
+   "ffmcap": 37.28,
+   "close": 56.86
   },
   {
    "code": "544616",
@@ -604,24 +574,34 @@
    "close": 145.0
   },
   {
-   "code": "544738",
-   "name": "SPECIALITY MEDICINES LIMITED",
-   "isin": "INE0R0M01014",
-   "sym": "SPML.BO",
-   "weight": 0.5,
-   "mcap": 130.78,
-   "ffmcap": 35.31,
-   "close": 148.85
-  },
-  {
    "code": "544667",
    "name": "Dachepalli Publishers Limited",
    "isin": "INE1F9M01018",
    "sym": "DACHEPALLI.BO",
    "weight": 0.49,
-   "mcap": 134.78,
-   "ffmcap": 35.04,
-   "close": 90.0
+   "mcap": 134.86,
+   "ffmcap": 35.06,
+   "close": 90.05
+  },
+  {
+   "code": "544641",
+   "name": "K. V. TOYS INDIA LIMITED",
+   "isin": "INE1IE301018",
+   "sym": "KVTOYS.BO",
+   "weight": 0.49,
+   "mcap": 130.0,
+   "ffmcap": 35.1,
+   "close": 207.0
+  },
+  {
+   "code": "544811",
+   "name": "KRATIKAL TECH LIMITED",
+   "isin": "INE1L0M01019",
+   "sym": "KRATIKAL.BO",
+   "weight": 0.49,
+   "mcap": 182.56,
+   "ffmcap": 34.69,
+   "close": 164.45
   },
   {
    "code": "544982",
@@ -629,79 +609,89 @@
    "isin": "INE0TBC01014",
    "sym": "PARASYNTEX.BO",
    "weight": 0.49,
-   "mcap": 99.81,
-   "ffmcap": 34.94,
-   "close": 54.25
+   "mcap": 99.54,
+   "ffmcap": 34.84,
+   "close": 54.1
   },
   {
-   "code": "544876",
-   "name": "ENS Enterprises Limited",
-   "isin": "INE23ER01017",
-   "sym": "ENS.BO",
-   "weight": 0.48,
-   "mcap": 179.66,
-   "ffmcap": 34.14,
-   "close": 132.15
+   "code": "544774",
+   "name": "SMR Jewels Limited",
+   "isin": "INE11XK01017",
+   "sym": "SMR.BO",
+   "weight": 0.49,
+   "mcap": 128.08,
+   "ffmcap": 34.58,
+   "close": 68.66
   },
   {
    "code": "544798",
    "name": "DIKSHA POLYMERS LIMITED",
    "isin": "INE1OSI01014",
    "sym": "DIKSHA.BO",
+   "weight": 0.48,
+   "mcap": 109.14,
+   "ffmcap": 33.83,
+   "close": 210.0
+  },
+  {
+   "code": "544738",
+   "name": "SPECIALITY MEDICINES LIMITED",
+   "isin": "INE0R0M01014",
+   "sym": "SPML.BO",
+   "weight": 0.48,
+   "mcap": 125.38,
+   "ffmcap": 33.85,
+   "close": 142.7
+  },
+  {
+   "code": "544876",
+   "name": "ENS Enterprises Limited",
+   "isin": "INE23ER01017",
+   "sym": "ENS.BO",
    "weight": 0.47,
-   "mcap": 107.84,
-   "ffmcap": 33.43,
-   "close": 207.5
+   "mcap": 174.42,
+   "ffmcap": 33.14,
+   "close": 128.3
   },
   {
    "code": "544980",
    "name": "SJP ULTRASONICS LIMITED",
    "isin": "INE0S4601017",
    "sym": "SJP.BO",
-   "weight": 0.47,
-   "mcap": 123.58,
-   "ffmcap": 33.37,
-   "close": 95.5
+   "weight": 0.46,
+   "mcap": 120.55,
+   "ffmcap": 32.55,
+   "close": 93.16
   },
   {
-   "code": "544708",
-   "name": "Yashhtej Industries (India) Li",
-   "isin": "INE1O6P01016",
-   "sym": "YASHHTEJ.BO",
-   "weight": 0.47,
-   "mcap": 94.51,
-   "ffmcap": 33.08,
-   "close": 40.95
+   "code": "545007",
+   "name": "Core4 Engineers Limited",
+   "isin": "INE1RY601016",
+   "sym": "CORE4.BO",
+   "weight": 0.45,
+   "mcap": 150.78,
+   "ffmcap": 31.66,
+   "close": 72.9
   },
   {
    "code": "544941",
    "name": "FX Multitech Limited",
    "isin": "INE1D0M01019",
    "sym": "FXML.BO",
-   "weight": 0.46,
-   "mcap": 170.81,
-   "ffmcap": 32.45,
-   "close": 118.95
+   "weight": 0.45,
+   "mcap": 168.73,
+   "ffmcap": 32.06,
+   "close": 117.5
   },
   {
-   "code": "544856",
-   "name": "FUSION KLASSROOM EDUTECH LIMIT",
-   "isin": "INE1LMA01010",
-   "sym": "KLASSROOM.BO",
-   "weight": 0.44,
-   "mcap": 163.51,
-   "ffmcap": 31.07,
-   "close": 175.5
-  },
-  {
-   "code": "544637",
-   "name": "Methodhub Software Limited",
-   "isin": "INE0QZR01017",
-   "sym": "METHODHUB.BO",
-   "weight": 0.44,
-   "mcap": 110.67,
-   "ffmcap": 30.99,
-   "close": 58.7
+   "code": "544708",
+   "name": "Yashhtej Industries (India) Li",
+   "isin": "INE1O6P01016",
+   "sym": "YASHHTEJ.BO",
+   "weight": 0.45,
+   "mcap": 92.32,
+   "ffmcap": 32.31,
+   "close": 40.0
   },
   {
    "code": "544940",
@@ -709,29 +699,19 @@
    "isin": "INE1W8R01018",
    "sym": "ROBOKIDZ.BO",
    "weight": 0.44,
-   "mcap": 164.19,
-   "ffmcap": 31.2,
-   "close": 151.2
+   "mcap": 165.82,
+   "ffmcap": 31.51,
+   "close": 152.7
   },
   {
-   "code": "545007",
-   "name": "Core4 Engineers Limited",
-   "isin": "INE1RY601016",
-   "sym": "CORE4.BO",
+   "code": "544856",
+   "name": "FUSION KLASSROOM EDUTECH LIMIT",
+   "isin": "INE1LMA01010",
+   "sym": "KLASSROOM.BO",
    "weight": 0.43,
-   "mcap": 145.13,
-   "ffmcap": 30.48,
-   "close": 70.17
-  },
-  {
-   "code": "544711",
-   "name": "KIAASA RETAIL LIMITED",
-   "isin": "INE1C3F01018",
-   "sym": "KIAASA.BO",
-   "weight": 0.43,
-   "mcap": 101.72,
-   "ffmcap": 30.52,
-   "close": 55.8
+   "mcap": 160.25,
+   "ffmcap": 30.45,
+   "close": 172.0
   },
   {
    "code": "544804",
@@ -739,19 +719,39 @@
    "isin": "INE0KYI01012",
    "sym": "RIYAASAT.BO",
    "weight": 0.43,
-   "mcap": 114.26,
-   "ffmcap": 30.85,
-   "close": 106.35
+   "mcap": 113.35,
+   "ffmcap": 30.6,
+   "close": 105.5
   },
   {
-   "code": "544675",
-   "name": "Gabion Technologies India Limi",
-   "isin": "INE1H1501013",
-   "sym": "GTIL.BO",
+   "code": "544711",
+   "name": "KIAASA RETAIL LIMITED",
+   "isin": "INE1C3F01018",
+   "sym": "KIAASA.BO",
    "weight": 0.42,
-   "mcap": 134.39,
-   "ffmcap": 29.57,
-   "close": 99.0
+   "mcap": 100.27,
+   "ffmcap": 30.08,
+   "close": 55.0
+  },
+  {
+   "code": "544637",
+   "name": "Methodhub Software Limited",
+   "isin": "INE0QZR01017",
+   "sym": "METHODHUB.BO",
+   "weight": 0.42,
+   "mcap": 106.22,
+   "ffmcap": 29.74,
+   "close": 56.34
+  },
+  {
+   "code": "544676",
+   "name": "YAJUR FIBRES LIMITED",
+   "isin": "INE0CNJ01010",
+   "sym": "YAJUR.BO",
+   "weight": 0.42,
+   "mcap": 100.03,
+   "ffmcap": 30.01,
+   "close": 44.1
   },
   {
    "code": "544746",
@@ -759,9 +759,19 @@
    "isin": "INE0UMH01018",
    "sym": "SCDL.BO",
    "weight": 0.41,
-   "mcap": 131.45,
-   "ffmcap": 28.92,
-   "close": 66.3
+   "mcap": 132.84,
+   "ffmcap": 29.22,
+   "close": 67.0
+  },
+  {
+   "code": "544675",
+   "name": "Gabion Technologies India Limi",
+   "isin": "INE1H1501013",
+   "sym": "GTIL.BO",
+   "weight": 0.4,
+   "mcap": 128.96,
+   "ffmcap": 28.37,
+   "close": 95.0
   },
   {
    "code": "544852",
@@ -774,34 +784,14 @@
    "close": 137.6
   },
   {
-   "code": "544643",
-   "name": "PRODOCS SOLUTIONS LIMITED",
-   "isin": "INE10XK01019",
-   "sym": "PRODOCS.BO",
-   "weight": 0.4,
-   "mcap": 100.82,
-   "ffmcap": 28.23,
-   "close": 143.0
-  },
-  {
-   "code": "544810",
-   "name": "Sampark India Logistics Limite",
-   "isin": "INE147701010",
-   "sym": "SILL.BO",
-   "weight": 0.4,
-   "mcap": 148.33,
-   "ffmcap": 28.18,
-   "close": 121.0
-  },
-  {
-   "code": "544676",
-   "name": "YAJUR FIBRES LIMITED",
-   "isin": "INE0CNJ01010",
-   "sym": "YAJUR.BO",
-   "weight": 0.4,
-   "mcap": 95.54,
-   "ffmcap": 28.66,
-   "close": 42.12
+   "code": "545015",
+   "name": "Carver Roboweld Limited",
+   "isin": "INE1FY301017",
+   "sym": "CRL.BO",
+   "weight": 0.39,
+   "mcap": 145.05,
+   "ffmcap": 27.56,
+   "close": 110.7
   },
   {
    "code": "544848",
@@ -814,34 +804,14 @@
    "close": 61.0
   },
   {
-   "code": "545015",
-   "name": "Carver Roboweld Limited",
-   "isin": "INE1FY301017",
-   "sym": "CRL.BO",
-   "weight": 0.38,
-   "mcap": 141.58,
-   "ffmcap": 26.9,
-   "close": 108.05
-  },
-  {
    "code": "544854",
    "name": "Dhaval Packaging Limited",
    "isin": "INE1HX301016",
    "sym": "DHAVAL.BO",
    "weight": 0.38,
-   "mcap": 141.01,
-   "ffmcap": 26.79,
-   "close": 102.65
-  },
-  {
-   "code": "544863",
-   "name": "LAPL AUTOMOTIVE LIMITED",
-   "isin": "INE0X9I01023",
-   "sym": "LAPL.BO",
-   "weight": 0.38,
-   "mcap": 133.82,
-   "ffmcap": 26.76,
-   "close": 106.75
+   "mcap": 142.86,
+   "ffmcap": 27.14,
+   "close": 104.0
   },
   {
    "code": "544680",
@@ -854,24 +824,64 @@
    "close": 307.3
   },
   {
+   "code": "544643",
+   "name": "PRODOCS SOLUTIONS LIMITED",
+   "isin": "INE10XK01019",
+   "sym": "PRODOCS.BO",
+   "weight": 0.38,
+   "mcap": 95.88,
+   "ffmcap": 26.85,
+   "close": 136.0
+  },
+  {
    "code": "544932",
    "name": "Quanto Agroworld Limited",
    "isin": "INE0OAB01019",
    "sym": "QAL.BO",
-   "weight": 0.37,
-   "mcap": 100.08,
-   "ffmcap": 26.02,
-   "close": 57.23
+   "weight": 0.38,
+   "mcap": 104.9,
+   "ffmcap": 27.28,
+   "close": 59.99
+  },
+  {
+   "code": "544810",
+   "name": "Sampark India Logistics Limite",
+   "isin": "INE147701010",
+   "sym": "SILL.BO",
+   "weight": 0.38,
+   "mcap": 142.14,
+   "ffmcap": 27.01,
+   "close": 115.95
+  },
+  {
+   "code": "545064",
+   "name": "SOBO Films Holding Limited",
+   "isin": "INE1NXX01015",
+   "sym": "SOBO.BO",
+   "weight": 0.38,
+   "mcap": 90.39,
+   "ffmcap": 27.12,
+   "close": 79.0
   },
   {
    "code": "544671",
    "name": "APOLLO TECHNO INDUSTRIES LIMIT",
    "isin": "INE0X4A01013",
    "sym": "ATIL.BO",
+   "weight": 0.37,
+   "mcap": 96.99,
+   "ffmcap": 26.19,
+   "close": 70.85
+  },
+  {
+   "code": "544863",
+   "name": "LAPL AUTOMOTIVE LIMITED",
+   "isin": "INE0X9I01023",
+   "sym": "LAPL.BO",
    "weight": 0.36,
-   "mcap": 93.76,
-   "ffmcap": 25.31,
-   "close": 68.49
+   "mcap": 128.37,
+   "ffmcap": 25.67,
+   "close": 102.4
   },
   {
    "code": "544948",
@@ -879,19 +889,19 @@
    "isin": "INE0WOK01014",
    "sym": "UNITEC.BO",
    "weight": 0.36,
-   "mcap": 134.82,
-   "ffmcap": 25.62,
-   "close": 93.5
+   "mcap": 136.26,
+   "ffmcap": 25.89,
+   "close": 94.5
   },
   {
-   "code": "544686",
-   "name": "SHAYONA ENGINEERING LIMITED",
-   "isin": "INE0UCL01011",
-   "sym": "SHAYONAENG.BO",
-   "weight": 0.35,
-   "mcap": 91.58,
-   "ffmcap": 24.73,
-   "close": 235.3
+   "code": "545048",
+   "name": "VISHWAS REFOILS & CONSUMER LIM",
+   "isin": "INE0Q8001010",
+   "sym": "VRCL.BO",
+   "weight": 0.36,
+   "mcap": 116.98,
+   "ffmcap": 25.74,
+   "close": 122.51
   },
   {
    "code": "544944",
@@ -904,14 +914,24 @@
    "close": 68.0
   },
   {
-   "code": "545048",
-   "name": "VISHWAS REFOILS & CONSUMER LIM",
-   "isin": "INE0Q8001010",
-   "sym": "VRCL.BO",
+   "code": "544686",
+   "name": "SHAYONA ENGINEERING LIMITED",
+   "isin": "INE0UCL01011",
+   "sym": "SHAYONAENG.BO",
+   "weight": 0.34,
+   "mcap": 89.52,
+   "ffmcap": 24.17,
+   "close": 230.0
+  },
+  {
+   "code": "544869",
+   "name": "Sham Foam Limited",
+   "isin": "INE0Z9N01013",
+   "sym": "SHAMFOAM.BO",
    "weight": 0.33,
-   "mcap": 106.12,
-   "ffmcap": 23.35,
-   "close": 111.13
+   "mcap": 85.67,
+   "ffmcap": 23.13,
+   "close": 74.55
   },
   {
    "code": "544747",
@@ -919,19 +939,9 @@
    "isin": "INE1OSW01015",
    "sym": "EMIAC.BO",
    "weight": 0.32,
-   "mcap": 118.74,
-   "ffmcap": 22.56,
-   "close": 96.99
-  },
-  {
-   "code": "544943",
-   "name": "HIMALAYA NUTRAVEDICS INDIA LIM",
-   "isin": "INE1OTR01013",
-   "sym": "HNIL.BO",
-   "weight": 0.32,
-   "mcap": 113.6,
-   "ffmcap": 22.72,
-   "close": 129.0
+   "mcap": 121.19,
+   "ffmcap": 23.03,
+   "close": 98.99
   },
   {
    "code": "544751",
@@ -944,24 +954,24 @@
    "close": 116.0
   },
   {
-   "code": "544869",
-   "name": "Sham Foam Limited",
-   "isin": "INE0Z9N01013",
-   "sym": "SHAMFOAM.BO",
+   "code": "545054",
+   "name": "Mother Agri Food Limited",
+   "isin": "INE0ROK01014",
+   "sym": "MOTHERAGRI.BO",
    "weight": 0.32,
-   "mcap": 83.87,
-   "ffmcap": 22.65,
-   "close": 72.99
+   "mcap": 104.43,
+   "ffmcap": 22.98,
+   "close": 49.6
   },
   {
    "code": "544954",
    "name": "Roopa Screen Limited",
    "isin": "INE2BTZ01011",
    "sym": "ROOPA.BO",
-   "weight": 0.31,
-   "mcap": 109.68,
-   "ffmcap": 21.94,
-   "close": 99.1
+   "weight": 0.32,
+   "mcap": 112.01,
+   "ffmcap": 22.4,
+   "close": 101.2
   },
   {
    "code": "544977",
@@ -969,19 +979,19 @@
    "isin": "INE17HG01015",
    "sym": "SOLLFEGE.BO",
    "weight": 0.31,
-   "mcap": 55.0,
-   "ffmcap": 22.0,
-   "close": 55.0
+   "mcap": 55.15,
+   "ffmcap": 22.06,
+   "close": 55.15
   },
   {
-   "code": "544905",
-   "name": "Farm Peace Limited",
-   "isin": "INE0W2E01010",
-   "sym": "FARMPEACE.BO",
+   "code": "544772",
+   "name": "AUREATE TRADDE LIMITED",
+   "isin": "INE1KVL01010",
+   "sym": "AUREATE.BO",
    "weight": 0.3,
-   "mcap": 81.18,
-   "ffmcap": 21.11,
-   "close": 39.45
+   "mcap": 72.07,
+   "ffmcap": 21.62,
+   "close": 55.5
   },
   {
    "code": "544859",
@@ -989,29 +999,39 @@
    "isin": "INE1ZGR01024",
    "sym": "GVELECTRIC.BO",
    "weight": 0.29,
-   "mcap": 97.0,
-   "ffmcap": 20.37,
-   "close": 86.0
+   "mcap": 97.56,
+   "ffmcap": 20.49,
+   "close": 86.5
   },
   {
-   "code": "544772",
-   "name": "AUREATE TRADDE LIMITED",
-   "isin": "INE1KVL01010",
-   "sym": "AUREATE.BO",
-   "weight": 0.28,
-   "mcap": 65.71,
-   "ffmcap": 19.71,
-   "close": 50.6
+   "code": "544943",
+   "name": "HIMALAYA NUTRAVEDICS INDIA LIM",
+   "isin": "INE1OTR01013",
+   "sym": "HNIL.BO",
+   "weight": 0.29,
+   "mcap": 104.75,
+   "ffmcap": 20.95,
+   "close": 118.95
   },
   {
-   "code": "544972",
-   "name": "BLACK OPAL CONSULTANTS LIMITED",
-   "isin": "INE0M3101012",
-   "sym": "BLACKOPAL.BO",
+   "code": "544939",
+   "name": "VIVEKANAND COTSPIN LIMITED",
+   "isin": "INE1JJP01018",
+   "sym": "VIVEKANAND.BO",
+   "weight": 0.29,
+   "mcap": 107.47,
+   "ffmcap": 20.42,
+   "close": 48.3
+  },
+  {
+   "code": "544905",
+   "name": "Farm Peace Limited",
+   "isin": "INE0W2E01010",
+   "sym": "FARMPEACE.BO",
    "weight": 0.28,
-   "mcap": 105.77,
-   "ffmcap": 20.1,
-   "close": 100.0
+   "mcap": 76.18,
+   "ffmcap": 19.81,
+   "close": 37.02
   },
   {
    "code": "544947",
@@ -1029,9 +1049,19 @@
    "isin": "INE1LLG01019",
    "sym": "SAIURJA.BO",
    "weight": 0.28,
-   "mcap": 93.5,
-   "ffmcap": 19.64,
-   "close": 122.4
+   "mcap": 93.42,
+   "ffmcap": 19.62,
+   "close": 122.3
+  },
+  {
+   "code": "544904",
+   "name": "FLY-HI MARITIME TRAVELS LIMITE",
+   "isin": "INE2J7801015",
+   "sym": "FLYHI.BO",
+   "weight": 0.27,
+   "mcap": 52.61,
+   "ffmcap": 18.94,
+   "close": 37.1
   },
   {
    "code": "544978",
@@ -1044,34 +1074,24 @@
    "close": 45.0
   },
   {
-   "code": "544939",
-   "name": "VIVEKANAND COTSPIN LIMITED",
-   "isin": "INE1JJP01018",
-   "sym": "VIVEKANAND.BO",
-   "weight": 0.27,
-   "mcap": 102.35,
-   "ffmcap": 19.45,
-   "close": 46.0
-  },
-  {
    "code": "544843",
    "name": "ADVANCE TECHNOFORGE LIMITED",
    "isin": "INE13ZJ01010",
    "sym": "ADVANCETL.BO",
    "weight": 0.26,
-   "mcap": 65.02,
-   "ffmcap": 18.21,
-   "close": 72.0
+   "mcap": 65.52,
+   "ffmcap": 18.35,
+   "close": 72.55
   },
   {
-   "code": "544904",
-   "name": "FLY-HI MARITIME TRAVELS LIMITE",
-   "isin": "INE2J7801015",
-   "sym": "FLYHI.BO",
+   "code": "544972",
+   "name": "BLACK OPAL CONSULTANTS LIMITED",
+   "isin": "INE0M3101012",
+   "sym": "BLACKOPAL.BO",
    "weight": 0.26,
-   "mcap": 51.33,
-   "ffmcap": 18.48,
-   "close": 36.2
+   "mcap": 98.31,
+   "ffmcap": 18.68,
+   "close": 92.95
   },
   {
    "code": "544946",
@@ -1079,29 +1099,19 @@
    "isin": "INE0CJT01025",
    "sym": "LIQVD.BO",
    "weight": 0.26,
-   "mcap": 58.22,
-   "ffmcap": 18.63,
-   "close": 26.15
+   "mcap": 56.77,
+   "ffmcap": 18.17,
+   "close": 25.5
   },
   {
    "code": "544955",
    "name": "Peshwa Wheat Limited",
    "isin": "INE0SR101016",
    "sym": "PESHWA.BO",
-   "weight": 0.26,
-   "mcap": 65.08,
-   "ffmcap": 18.22,
-   "close": 34.2
-  },
-  {
-   "code": "544813",
-   "name": "Seemax Resources Limited",
-   "isin": "INE1EVO01017",
-   "sym": "SEEMAX.BO",
    "weight": 0.25,
-   "mcap": 55.15,
-   "ffmcap": 17.65,
-   "close": 125.34
+   "mcap": 62.22,
+   "ffmcap": 17.42,
+   "close": 32.7
   },
   {
    "code": "544673",
@@ -1109,19 +1119,19 @@
    "isin": "INE1HK501016",
    "sym": "MDRC.BO",
    "weight": 0.24,
-   "mcap": 75.36,
-   "ffmcap": 17.33,
-   "close": 49.91
+   "mcap": 75.27,
+   "ffmcap": 17.31,
+   "close": 49.85
   },
   {
-   "code": "544983",
-   "name": "TNA SOLUTIONS LIMITED",
-   "isin": "INE10VL01011",
-   "sym": "TNA.BO",
+   "code": "544813",
+   "name": "Seemax Resources Limited",
+   "isin": "INE1EVO01017",
+   "sym": "SEEMAX.BO",
    "weight": 0.24,
-   "mcap": 91.31,
-   "ffmcap": 17.35,
-   "close": 44.74
+   "mcap": 54.05,
+   "ffmcap": 17.3,
+   "close": 122.85
   },
   {
    "code": "544629",
@@ -1129,9 +1139,9 @@
    "isin": "INE0W4D01018",
    "sym": "RAVEL.BO",
    "weight": 0.23,
-   "mcap": 60.59,
-   "ffmcap": 16.36,
-   "close": 88.34
+   "mcap": 60.26,
+   "ffmcap": 16.27,
+   "close": 87.86
   },
   {
    "code": "544933",
@@ -1139,9 +1149,19 @@
    "isin": "INE05UY01016",
    "sym": "SHAKTIPOLY.BO",
    "weight": 0.23,
-   "mcap": 75.79,
-   "ffmcap": 16.67,
-   "close": 44.25
+   "mcap": 73.65,
+   "ffmcap": 16.2,
+   "close": 43.0
+  },
+  {
+   "code": "544983",
+   "name": "TNA SOLUTIONS LIMITED",
+   "isin": "INE10VL01011",
+   "sym": "TNA.BO",
+   "weight": 0.23,
+   "mcap": 85.67,
+   "ffmcap": 16.28,
+   "close": 41.98
   },
   {
    "code": "544858",
@@ -1149,9 +1169,9 @@
    "isin": "INE0WR901013",
    "sym": "AEGEUS.BO",
    "weight": 0.22,
-   "mcap": 79.6,
-   "ffmcap": 15.92,
-   "close": 95.05
+   "mcap": 79.56,
+   "ffmcap": 15.91,
+   "close": 95.0
   },
   {
    "code": "544897",
@@ -1159,9 +1179,9 @@
    "isin": "INE0LHB01010",
    "sym": "PALUCK.BO",
    "weight": 0.22,
-   "mcap": 65.9,
-   "ffmcap": 15.82,
-   "close": 31.65
+   "mcap": 66.13,
+   "ffmcap": 15.87,
+   "close": 31.76
   },
   {
    "code": "544769",
@@ -1178,10 +1198,10 @@
    "name": "Luxury Time Limited",
    "isin": "INE1CJB01013",
    "sym": "LUXURY.BO",
-   "weight": 0.21,
-   "mcap": 52.42,
-   "ffmcap": 14.68,
-   "close": 63.5
+   "weight": 0.2,
+   "mcap": 49.53,
+   "ffmcap": 13.87,
+   "close": 60.0
   },
   {
    "code": "544910",
@@ -1189,9 +1209,9 @@
    "isin": "INE1ET101019",
    "sym": "APANA.BO",
    "weight": 0.19,
-   "mcap": 41.18,
-   "ffmcap": 13.18,
-   "close": 23.52
+   "mcap": 41.15,
+   "ffmcap": 13.17,
+   "close": 23.5
   },
   {
    "code": "544646",
@@ -1199,19 +1219,19 @@
    "isin": "INE0O9L01010",
    "sym": "SHIPWAVES.BO",
    "weight": 0.19,
-   "mcap": 41.03,
-   "ffmcap": 13.54,
-   "close": 2.9
+   "mcap": 39.9,
+   "ffmcap": 13.17,
+   "close": 2.82
   },
   {
    "code": "544621",
    "name": "SSMD AGROTECH INDIA LIMITED",
    "isin": "INE1U2R01013",
    "sym": "SSMD.BO",
-   "weight": 0.19,
-   "mcap": 41.6,
-   "ffmcap": 13.31,
-   "close": 48.0
+   "weight": 0.18,
+   "mcap": 40.56,
+   "ffmcap": 12.98,
+   "close": 46.8
   },
   {
    "code": "544796",
@@ -1219,29 +1239,9 @@
    "isin": "INE0TKX01011",
    "sym": "LIOTECH.BO",
    "weight": 0.17,
-   "mcap": 42.65,
-   "ffmcap": 12.37,
-   "close": 109.35
-  },
-  {
-   "code": "544688",
-   "name": "KASTURI METAL COMPOSITE LIMITE",
-   "isin": "INE0T1301023",
-   "sym": "KASTURI.BO",
-   "weight": 0.16,
-   "mcap": 49.38,
-   "ffmcap": 11.36,
-   "close": 47.5
-  },
-  {
-   "code": "544931",
-   "name": "VAMA WOVENFAB LIMITED",
-   "isin": "INE1G7R01010",
-   "sym": "VAMAWOVEN.BO",
-   "weight": 0.16,
-   "mcap": 41.51,
-   "ffmcap": 11.62,
-   "close": 80.0
+   "mcap": 41.34,
+   "ffmcap": 11.99,
+   "close": 106.0
   },
   {
    "code": "544920",
@@ -1249,9 +1249,9 @@
    "isin": "INE0RMA01019",
    "sym": "AMTECH.BO",
    "weight": 0.15,
-   "mcap": 55.61,
+   "mcap": 55.62,
    "ffmcap": 10.57,
-   "close": 62.99
+   "close": 63.0
   },
   {
    "code": "544677",
@@ -1269,29 +1269,49 @@
    "isin": "INE0V3T01017",
    "sym": "JIVIAL.BO",
    "weight": 0.15,
-   "mcap": 29.63,
-   "ffmcap": 10.37,
-   "close": 63.45
+   "mcap": 29.65,
+   "ffmcap": 10.38,
+   "close": 63.5
   },
   {
-   "code": "544926",
-   "name": "Panchatv Bharat Limited",
-   "isin": "INE0VXN01011",
-   "sym": "PANCHATV.BO",
+   "code": "544688",
+   "name": "KASTURI METAL COMPOSITE LIMITE",
+   "isin": "INE0T1301023",
+   "sym": "KASTURI.BO",
    "weight": 0.15,
-   "mcap": 35.91,
-   "ffmcap": 10.77,
-   "close": 61.37
+   "mcap": 47.57,
+   "ffmcap": 10.94,
+   "close": 45.76
   },
   {
-   "code": "544683",
-   "name": "Aritas Vinyl Limited",
-   "isin": "INE1D8001016",
-   "sym": "ARITAS.BO",
+   "code": "544648",
+   "name": "UNISEM AGRITECH LIMITED",
+   "isin": "INE1FHV01026",
+   "sym": "UNISEM.BO",
+   "weight": 0.15,
+   "mcap": 37.96,
+   "ffmcap": 11.01,
+   "close": 33.5
+  },
+  {
+   "code": "544931",
+   "name": "VAMA WOVENFAB LIMITED",
+   "isin": "INE1G7R01010",
+   "sym": "VAMAWOVEN.BO",
+   "weight": 0.15,
+   "mcap": 38.5,
+   "ffmcap": 10.78,
+   "close": 74.2
+  },
+  {
+   "code": "545024",
+   "name": "Antala Industries Limited",
+   "isin": "INE15Z101013",
+   "sym": "ANTALA.BO",
    "weight": 0.14,
-   "mcap": 24.02,
-   "ffmcap": 9.85,
-   "close": 12.2
+   "mcap": 33.59,
+   "ffmcap": 9.74,
+   "close": 27.63
   },
   {
    "code": "544630",
@@ -1299,9 +1319,9 @@
    "isin": "INE1FJE01010",
    "sym": "HELLOJI.BO",
    "weight": 0.14,
-   "mcap": 37.49,
-   "ffmcap": 10.12,
-   "close": 109.3
+   "mcap": 37.73,
+   "ffmcap": 10.19,
+   "close": 110.0
   },
   {
    "code": "544693",
@@ -1314,16 +1334,6 @@
    "close": 24.0
   },
   {
-   "code": "544663",
-   "name": "NEPTUNE LOGITEK LIMITED",
-   "isin": "INE1NQ501012",
-   "sym": "NEPLOG.BO",
-   "weight": 0.14,
-   "mcap": 35.62,
-   "ffmcap": 9.62,
-   "close": 26.0
-  },
-  {
    "code": "544698",
    "name": "PAN HR SOLUTION LIMITED",
    "isin": "INE1N9E01015",
@@ -1334,34 +1344,34 @@
    "close": 49.99
   },
   {
+   "code": "544926",
+   "name": "Panchatv Bharat Limited",
+   "isin": "INE0VXN01011",
+   "sym": "PANCHATV.BO",
+   "weight": 0.14,
+   "mcap": 32.98,
+   "ffmcap": 9.89,
+   "close": 56.36
+  },
+  {
+   "code": "544663",
+   "name": "NEPTUNE LOGITEK LIMITED",
+   "isin": "INE1NQ501012",
+   "sym": "NEPLOG.BO",
+   "weight": 0.13,
+   "mcap": 34.25,
+   "ffmcap": 9.25,
+   "close": 25.0
+  },
+  {
    "code": "544872",
    "name": "Q&T FOODS LIMITED",
    "isin": "INE13G401012",
    "sym": "QTFOODS.BO",
-   "weight": 0.14,
-   "mcap": 31.08,
-   "ffmcap": 9.95,
-   "close": 43.92
-  },
-  {
-   "code": "544648",
-   "name": "UNISEM AGRITECH LIMITED",
-   "isin": "INE1FHV01026",
-   "sym": "UNISEM.BO",
-   "weight": 0.14,
-   "mcap": 34.0,
-   "ffmcap": 9.86,
-   "close": 30.0
-  },
-  {
-   "code": "545024",
-   "name": "Antala Industries Limited",
-   "isin": "INE15Z101013",
-   "sym": "ANTALA.BO",
    "weight": 0.13,
-   "mcap": 32.36,
-   "ffmcap": 9.38,
-   "close": 26.62
+   "mcap": 29.36,
+   "ffmcap": 9.39,
+   "close": 41.48
   },
   {
    "code": "544778",
@@ -1374,24 +1384,14 @@
    "close": 40.5
   },
   {
-   "code": "545016",
-   "name": "Ajwa Projects Limited",
-   "isin": "INE1NMO01017",
-   "sym": "AJWA.BO",
+   "code": "544683",
+   "name": "Aritas Vinyl Limited",
+   "isin": "INE1D8001016",
+   "sym": "ARITAS.BO",
    "weight": 0.12,
-   "mcap": 25.02,
-   "ffmcap": 8.51,
-   "close": 45.49
-  },
-  {
-   "code": "544884",
-   "name": "Dhanwel Hybrid Seeds Limited",
-   "isin": "INE0VWO01011",
-   "sym": "DHANWEL.BO",
-   "weight": 0.12,
-   "mcap": 28.67,
-   "ffmcap": 8.6,
-   "close": 31.5
+   "mcap": 21.66,
+   "ffmcap": 8.88,
+   "close": 11.0
   },
   {
    "code": "544768",
@@ -1399,9 +1399,9 @@
    "isin": "INE0YD301010",
    "sym": "MANIVENI.BO",
    "weight": 0.12,
-   "mcap": 45.02,
-   "ffmcap": 8.55,
-   "close": 23.0
+   "mcap": 44.04,
+   "ffmcap": 8.37,
+   "close": 22.5
   },
   {
    "code": "544659",
@@ -1414,6 +1414,16 @@
    "close": 20.36
   },
   {
+   "code": "545016",
+   "name": "Ajwa Projects Limited",
+   "isin": "INE1NMO01017",
+   "sym": "AJWA.BO",
+   "weight": 0.11,
+   "mcap": 22.76,
+   "ffmcap": 7.74,
+   "close": 41.37
+  },
+  {
    "code": "544800",
    "name": "ANUBHAV PLAST LIMITED",
    "isin": "INE1O7201010",
@@ -1424,14 +1434,14 @@
    "close": 36.0
   },
   {
-   "code": "544928",
-   "name": "Century Business Media Limited",
-   "isin": "INE16VF01010",
-   "sym": "CENTURYOOH.BO",
+   "code": "544884",
+   "name": "Dhanwel Hybrid Seeds Limited",
+   "isin": "INE0VWO01011",
+   "sym": "DHANWEL.BO",
    "weight": 0.11,
-   "mcap": 41.79,
-   "ffmcap": 7.52,
-   "close": 47.7
+   "mcap": 26.88,
+   "ffmcap": 8.06,
+   "close": 29.53
   },
   {
    "code": "544835",
@@ -1439,9 +1449,29 @@
    "isin": "INE1N3Y01016",
    "sym": "MALA.BO",
    "weight": 0.11,
-   "mcap": 42.59,
-   "ffmcap": 8.09,
-   "close": 43.0
+   "mcap": 41.6,
+   "ffmcap": 7.9,
+   "close": 42.0
+  },
+  {
+   "code": "544640",
+   "name": "Riddhi Display Equipments Limi",
+   "isin": "INE1DKT01011",
+   "sym": "RDEL.BO",
+   "weight": 0.1,
+   "mcap": 25.04,
+   "ffmcap": 7.26,
+   "close": 28.98
+  },
+  {
+   "code": "544928",
+   "name": "Century Business Media Limited",
+   "isin": "INE16VF01010",
+   "sym": "CENTURYOOH.BO",
+   "weight": 0.09,
+   "mcap": 37.15,
+   "ffmcap": 6.69,
+   "close": 42.4
   },
   {
    "code": "544759",
@@ -1449,29 +1479,19 @@
    "isin": "INE1CLW01015",
    "sym": "GLPL.BO",
    "weight": 0.09,
-   "mcap": 29.28,
-   "ffmcap": 6.15,
-   "close": 30.5
+   "mcap": 30.61,
+   "ffmcap": 6.43,
+   "close": 31.89
   },
   {
-   "code": "544902",
-   "name": "Phychem Technologies Limited",
-   "isin": "INE24YP01017",
-   "sym": "PHYCHEM.BO",
+   "code": "544624",
+   "name": "K K SILK MILLS LIMITED",
+   "isin": "INE0EOJ01014",
+   "sym": "KKSILK.BO",
    "weight": 0.09,
-   "mcap": 34.82,
-   "ffmcap": 6.62,
-   "close": 34.0
-  },
-  {
-   "code": "544640",
-   "name": "Riddhi Display Equipments Limi",
-   "isin": "INE1DKT01011",
-   "sym": "RDEL.BO",
-   "weight": 0.09,
-   "mcap": 21.5,
-   "ffmcap": 6.24,
-   "close": 24.89
+   "mcap": 18.71,
+   "ffmcap": 6.18,
+   "close": 8.34
   },
   {
    "code": "544967",
@@ -1479,9 +1499,9 @@
    "isin": "INE18CU01023",
    "sym": "SHIVCHEM.BO",
    "weight": 0.09,
-   "mcap": 21.18,
-   "ffmcap": 6.35,
-   "close": 28.12
+   "mcap": 21.24,
+   "ffmcap": 6.37,
+   "close": 28.2
   },
   {
    "code": "544834",
@@ -1489,19 +1509,19 @@
    "isin": "INE1WDC01012",
    "sym": "GULFLLOYDS.BO",
    "weight": 0.08,
-   "mcap": 21.16,
-   "ffmcap": 5.71,
-   "close": 31.45
+   "mcap": 20.19,
+   "ffmcap": 5.45,
+   "close": 30.0
   },
   {
-   "code": "544624",
-   "name": "K K SILK MILLS LIMITED",
-   "isin": "INE0EOJ01014",
-   "sym": "KKSILK.BO",
+   "code": "544902",
+   "name": "Phychem Technologies Limited",
+   "isin": "INE24YP01017",
+   "sym": "PHYCHEM.BO",
    "weight": 0.08,
-   "mcap": 17.32,
-   "ffmcap": 5.72,
-   "close": 7.72
+   "mcap": 30.78,
+   "ffmcap": 5.85,
+   "close": 30.06
   },
   {
    "code": "544779",
@@ -1509,9 +1529,19 @@
    "isin": "INE0YZ901011",
    "sym": "UHMVL.BO",
    "weight": 0.08,
-   "mcap": 17.84,
-   "ffmcap": 5.89,
-   "close": 26.85
+   "mcap": 17.51,
+   "ffmcap": 5.78,
+   "close": 26.35
+  },
+  {
+   "code": "544628",
+   "name": "Astron Multigrain Limited",
+   "isin": "INE0RUY01012",
+   "sym": "ASTRONMULT.BO",
+   "weight": 0.07,
+   "mcap": 14.18,
+   "ffmcap": 4.82,
+   "close": 16.49
   },
   {
    "code": "544883",
@@ -1519,19 +1549,9 @@
    "isin": "INE2F5H01015",
    "sym": "MOPSHOP.BO",
    "weight": 0.07,
-   "mcap": 18.72,
-   "ffmcap": 5.05,
-   "close": 26.0
-  },
-  {
-   "code": "544628",
-   "name": "Astron Multigrain Limited",
-   "isin": "INE0RUY01012",
-   "sym": "ASTRONMULT.BO",
-   "weight": 0.06,
-   "mcap": 13.33,
-   "ffmcap": 4.53,
-   "close": 15.5
+   "mcap": 18.53,
+   "ffmcap": 5.0,
+   "close": 25.74
   },
   {
    "code": "544625",
@@ -1539,9 +1559,9 @@
    "isin": "INE1BA901016",
    "sym": "LOGICIEL.BO",
    "weight": 0.06,
-   "mcap": 14.02,
-   "ffmcap": 3.92,
-   "close": 18.77
+   "mcap": 15.3,
+   "ffmcap": 4.28,
+   "close": 20.49
   },
   {
    "code": "544966",
@@ -1549,9 +1569,9 @@
    "isin": "INE0RNF01016",
    "sym": "PIND.BO",
    "weight": 0.06,
-   "mcap": 13.8,
-   "ffmcap": 4.14,
-   "close": 23.0
+   "mcap": 13.2,
+   "ffmcap": 3.96,
+   "close": 22.0
   },
   {
    "code": "544771",
@@ -1559,9 +1579,9 @@
    "isin": "INE1GM501015",
    "sym": "RFIL.BO",
    "weight": 0.06,
-   "mcap": 20.07,
-   "ffmcap": 4.01,
-   "close": 19.35
+   "mcap": 19.65,
+   "ffmcap": 3.93,
+   "close": 18.95
   },
   {
    "code": "544961",
@@ -1569,9 +1589,9 @@
    "isin": "INE1DLN01012",
    "sym": "DUDANI.BO",
    "weight": 0.04,
-   "mcap": 7.96,
-   "ffmcap": 2.79,
-   "close": 7.66
+   "mcap": 8.14,
+   "ffmcap": 2.85,
+   "close": 7.83
   },
   {
    "code": "544636",

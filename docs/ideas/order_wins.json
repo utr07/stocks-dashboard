@@ -1476,6 +1476,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/12acb56c-3871-477f-8f4e-26b205addbc9.pdf",
      "subject": "Saatvik Green Energy Ltd - 544526 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Receipt of Order Company Update Award of Order / Receipt of Order"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54fcfa1a-78e6-40fc-a02d-f7d3bd17b092.pdf",
+     "subject": "Saatvik Green Energy Ltd - 544526 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Receipt of Order Company Update Award of Order / Receipt of Order"
     }
    ]
   },
@@ -2399,6 +2409,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/SPEL_18112026153158_Intimationbaggingoforder.pdf",
      "subject": "Bagging/Receiving of orders/contracts Supreme Power Equipment Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 11.4,
+     "display": "₹ 11.40 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/SPEL_16122026140115_Intimationbaggingoforder.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Supreme Power Equipment Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
     }
    ]
   },
@@ -2639,7 +2659,7 @@
   "INE324L01013": {
    "name": "R.P.P. Infra Projects Limited",
    "nse": "RPPINFRA",
-   "bse": null,
+   "bse": "533284",
    "wins": [
     {
      "filed": "2025-10-19",
@@ -2710,6 +2730,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.com/corporate/RPPINFRA_23052026110251_Reg30_work_order-SIPCOT-23052026.pdf",
      "subject": "Bagging/Receiving of orders/contracts R.P.P. Infra Projects Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 111.52,
+     "display": "₹ 111.52 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/39f54c15-0257-41f5-bc9f-7362dc1fb605.pdf",
+     "subject": "R P P Infra Projects Ltd - 533284 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order The Company as the Lead Partner of the Joint Venture comprising M/s. R P P Infra Projects Li"
     }
    ]
   },
@@ -2977,6 +3007,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7595921-3741-4dd4-b823-b24714a0d9a1.pdf",
      "subject": "Pace Digitek Ltd - 544550 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of receipt of the order. Company Update Award of Order / Receipt of Order"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 260.13,
+     "display": "₹ 2,601.28 mn",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5bce01ec-31c9-4212-ad01-5812535b6028.pdf",
+     "subject": "Pace Digitek Ltd - 544550 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Lineage Power Pvt Ltd (Material Subsidiary) received the order. Company Update Award of Order / Rece"
     }
    ]
   },
@@ -3114,6 +3154,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dcdbf085-ee75-4b15-bb5c-54d097ef68aa.pdf",
      "subject": "Kalpataru Projects International Ltd - 522287 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Press Release - KPIL SECURES NEW ORDER OF RS. 2610 CRORES Others "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 2534.0,
+     "display": "₹ 2,534 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7488915-32b1-4c48-98a6-113718e834a6.pdf",
+     "subject": "Kalpataru Projects International Ltd - 522287 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Press Release - KPIL SECURES NEW ORDERS OF RS. 2534 CRORES Others"
     }
    ]
   },
@@ -5479,6 +5529,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/ANLON_26112026173429_regulation_30_yamuna_noida_signed.pdf",
      "subject": "Bagging/Receiving of orders/contracts Anlon Technology Solutions Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 3.79,
+     "display": "₹ 3.79 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/ANLON_16122026125421_Regulation_30_reliance_signed.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Anlon Technology Solutions Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
     }
    ]
   },
@@ -5780,6 +5840,26 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fa9be82e-3ad9-404c-a195-1406d40ddd9f.pdf",
      "subject": "GPT Infraprojects Ltd - 533761 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Please find enclosed herewith Press Release on contract win by the Company, GPT Infraprojects L"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 120.95,
+     "display": "₹ 120.95 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3fd39efa-be8e-4e95-a2cc-06cf8e73b2aa.pdf",
+     "subject": "GPT Infraprojects Ltd - 533761 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Please find enclosed herewith Press Release on contract win by Alcon Builders and Engineers Pri"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 103.58,
+     "display": "₹ 103.58 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/GPTINFRA_15122026182740_103_Cr_Press_Release_intimation_Contract_win_151226_SGD.pdf",
+     "subject": "Bagging/Receiving of orders/contracts GPT Infraprojects Limited has informed the Exchange about Bagging/Receiving of orders/contracts by Alcon Builders and Engineers Private Limited, a wholly owned su"
     }
    ]
   },
@@ -8533,6 +8613,16 @@
      "fx": null,
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a574199c-c5e0-4c27-9fdf-caa07e7c5379.pdf",
+     "subject": "H.G. Infra Engineering Ltd - 541019 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Developmen"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 747.0,
+     "display": "₹ 7470.00 mn",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4664b98-e5be-44ae-8d86-c5ffae17ecf0.pdf",
      "subject": "H.G. Infra Engineering Ltd - 541019 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Developmen"
     }
    ]
@@ -13506,6 +13596,36 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e36bf78c-aef0-4eae-b8f2-41206fa80287.pdf",
      "subject": "Advait Energy Transitions Ltd - 543230 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Order received from GETCO Others "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 3.59,
+     "display": "US$ 389,250",
+     "currency": "USD",
+     "fx": "USD/INR 92.17 (2026-12-14, Yahoo INR=X)",
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5ba621d9-f62a-4b27-a041-5014825c1a76.pdf",
+     "subject": "Advait Energy Transitions Ltd - 543230 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Order received from Ducab Aluminium Company LLC. Others "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5b206bf-a55a-4c1d-9cba-d2998a609950.pdf",
+     "subject": "Advait Energy Transitions Ltd - 543230 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Order received from Ducab Aluminium Company LLC. Others "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 3.58,
+     "display": "US$ 389,250",
+     "currency": "USD",
+     "fx": "USD/INR 91.98 (2026-12-15, Yahoo INR=X)",
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133539_SEintimation_129520_Ducab_s.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Advait Energy Transitions Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
     }
    ]
   },
@@ -15714,6 +15834,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc3aeaa9-33e3-416d-9ffa-57edc47b2dee.pdf",
      "subject": "Om Power Transmission Ltd - 544750 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of receipt of Notification of Award from NTPC Renewable Energy Limited Company U"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 52.43,
+     "display": "₹ 52.43 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d61a2002-7dd1-4ca0-97ee-3bcd1543c423.pdf",
+     "subject": "Om Power Transmission Ltd - 544750 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of receipt of order Company Update Award of Order / Receipt of Order"
     }
    ]
   },
@@ -16907,6 +17037,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.com/corporate/PARTH_06112026115855_Cover_letter_signed.pdf",
      "subject": "Bagging/Receiving of orders/contracts Parth Electricals & Engineering Limited has informed the Exchange about Receiving of orders"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 498.13,
+     "display": "₹ 498.13 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/PARTH_16122026102451_Cover_letter_Intimation_of_new_order_signed.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Parth Electricals & Engineering Limited has informed the Exchange about Receiving of orders"
     }
    ]
   },
@@ -17022,6 +17162,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0ed9484d-74ef-4f6d-bdf4-84e63dbce67d.pdf",
      "subject": "Cranex Ltd - 522001 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Enclosed herewith is the intimation regarding the receipt of a Letter of Award (LOA) for new order valued "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 2.71,
+     "display": "₹ 2.71 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/47ab9364-c400-4f56-bbf7-fd7f34e3df3c.pdf",
+     "subject": "Cranex Ltd - 522001 - Announcement under Regulation 30 (LODR)-Press Release / Media Release Enclosed herewith is the Press Release dated 15th December, 2026, on the receipt of Purchase Order (PO) aggr"
     }
    ]
   },
@@ -17473,6 +17623,16 @@
      "fx": null,
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/DYNAMIC_12122026113721_Intimation_Bharat_Battery_12_Dec.pdf",
+     "subject": "Awarding of order(s)/contract(s) Dynamic Services & Security Limited has informed the Exchange about Awarding of order(s)/contract(s)"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 0.12,
+     "display": "₹ 11.65 lakh",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/DYNAMIC_15122026155452_Intimation_under_Regulation_30_of_SEBI_LODR_PCMM_Office.pdf",
      "subject": "Awarding of order(s)/contract(s) Dynamic Services & Security Limited has informed the Exchange about Awarding of order(s)/contract(s)"
     }
    ]
@@ -18187,6 +18347,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6bdb081d-5061-4c03-827e-59466ce8d238.pdf",
      "subject": "Siyaram Recycling Industries Ltd - 544047 - Announcement under Regulation 30 (LODR) - Awarding of order(s) or contract(s) Attached herewith Order update recieved from Anurag Impex Others "
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 4.31,
+     "display": "₹ 4.31 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bd368e8-d3de-49d1-99ba-a0fcceea0397.pdf",
+     "subject": "Siyaram Recycling Industries Ltd - 544047 - Announcement under Regulation 30 (LODR) - Awarding of order(s) or contract(s) Attached Order updates from Sahjanand Impex dated 16th December, 2026 Others "
     }
    ]
   },
@@ -19343,6 +19513,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f360059a-93e0-4895-b7b9-1b6b28944f45.pdf",
      "subject": "Refex Industries Ltd - 532884 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Refex Industries Limited bags a slab wise rate contract for transportation of pon"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 243.58,
+     "display": "₹ 243.58 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50601513-0a1e-4846-84b0-391dca191948.pdf",
+     "subject": "Refex Industries Ltd - 532884 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Refex Industries Limited secures a three-year contract for the Comprehensive Oper"
     }
    ]
   },
@@ -19504,6 +19684,26 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15134872-cded-486e-80ac-a73aa4afd639.pdf",
      "subject": "Shayona Engineering Ltd - 544686 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of Receipt of Purchase Order Company Update Award of Order / Receipt of Order"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 0.3,
+     "display": "₹ 30.38 lakh",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2aab5d1d-f982-47f2-92df-7ca003d3619f.pdf",
+     "subject": "Shayona Engineering Ltd - 544686 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Intimation of receipt of Purchase Order Others "
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 0.44,
+     "display": "₹ 44.20 lakh",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/71f47aa2-6958-4eb2-9f7e-82fce4ea5f38.pdf",
+     "subject": "Shayona Engineering Ltd - 544686 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Intimation of receipt of Purchase Order Others "
     }
    ]
   },
@@ -20245,6 +20445,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/REFEX2002_25112026140947_RIL_Bagging_of_Contract_25112026.pdf",
      "subject": "Bagging/Receiving of orders/contracts Venwind Refex Power Limited, a subsidiary of the Company, bags order for supply and Project execution of Wind Turbine Generator including Tubular Tower for 153.7 "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 243.58,
+     "display": "₹ 243.58 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/REFEX2002_15122026140034_RIL_STX_15122026.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Refex Industries Limited secured a three-year contract for the Comprehensive Operation and Maintenance of the Ash Handling Plant covering all units at a major pow"
     }
    ]
   },
@@ -20833,7 +21043,7 @@
   },
   "INE0Q8P01029": {
    "name": "Bondada Engineering Ltd",
-   "nse": null,
+   "nse": "BONDADA",
    "bse": "543971",
    "wins": [
     {
@@ -20865,6 +21075,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e14c8e93-5653-4234-b643-bc6f6a0b2232.pdf",
      "subject": "Bondada Engineering Ltd - 543971 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Intimation of receipt of orders by BKCS Engineering Technologies, a subsidiary"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 81.6,
+     "display": "₹ 81.6 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7f89c8e2-2378-4fa8-84ef-89339d6cb501.pdf",
+     "subject": "Bondada Engineering Ltd - 543971 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of awarding of orders Company Update Award of Order / Receipt of Order"
     }
    ]
   },
@@ -20908,6 +21128,16 @@
      "fx": null,
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/URBANENVIRO_26112026153042_Letter_NSE_Work_order_Aheri_gadchiroli.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Urban Enviro Waste Management Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 3.55,
+     "display": "₹ 3.55 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/URBANENVIRO_16122026134921_Letter_NSE_Work_order_Bhandara_MH.pdf",
      "subject": "Bagging/Receiving of orders/contracts Urban Enviro Waste Management Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
     }
    ]
@@ -21314,6 +21544,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a96c295-8540-4c76-9dd3-323ac7bff26e.pdf",
      "subject": "Sugs Lloyd Ltd - 544501 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Sugs LLoyd Secures Rs. 3.16 crore Rate Contract from Tata Power-DDL for SITC of 11Kv Auto Reclosure fo"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 80.93,
+     "display": "₹ 80.93 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c9c2b8a-ee39-45c2-9186-819537191193.pdf",
+     "subject": "Sugs Lloyd Ltd - 544501 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Intimation of enhancement of existing contract awarded by North Bihar power Distributio"
     }
    ]
   },
@@ -22161,6 +22401,16 @@
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/SKYTECH_21112026133526_Skytech_Announcement_dated_21-11-2026.pdf",
      "subject": "Bagging/Receiving of orders/contracts Skytech Infinite Platform Limited has informed the Exchange about Bagging/Receiving of orders/contracts from an Intermittent Contractor for Supply of PLC Automati"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 1.14,
+     "display": "₹ 1.14 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/SKYTECH_16122026174334_Skytech_Announcement_dated_16-12-2026.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Skytech Infinite Platform Limited has informed the Exchange about Bagging/Receiving of orders/contracts from an Intermittent Contractor for Supply, Erection & Com"
     }
    ]
   },
@@ -22293,6 +22543,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2332ffca-6de4-4085-b677-9fd2c4b1b13f.pdf",
      "subject": "Novus Loyalty Ltd - 544735 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Service agreement with Sarswat cO- Operative  Bank Limited Company Update Award of Order / Receipt "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b2749e6e-80ae-4c38-9fe7-95ef77c56e2c.pdf",
+     "subject": "Novus Loyalty Ltd - 544735 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Award of order Company Update Award of Order / Receipt of Order"
     }
    ]
   },
@@ -22871,6 +23131,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b963b64-b884-4a5b-bb7f-33e338d91a15.pdf",
      "subject": "Kwick Forensic Solutions Ltd - 544895 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Please refer attachment Others "
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": 5.23,
+     "display": "₹ 5.23 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8a315099-af3a-41f8-b2c3-e210aed7cbd5.pdf",
+     "subject": "Kwick Forensic Solutions Ltd - 544895 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) As per attached document Others "
     }
    ]
   },
@@ -23022,6 +23292,16 @@
      "fx": null,
      "src": "NSE",
      "doc": "https://nsearchives.nseindia.in/corporate/GPECO_14122026133612_Order_December_14_2026.pdf",
+     "subject": "Bagging/Receiving of orders/contracts GP Eco Solutions India Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 33.99,
+     "display": "₹ 33.99 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/GPECO_15122026113552_Consolidated_Order_December_15_2026.pdf",
      "subject": "Bagging/Receiving of orders/contracts GP Eco Solutions India Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
     }
    ]
@@ -23923,6 +24203,26 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b9563205-85d9-4e12-b84e-91de4e3913ed.pdf",
      "subject": "Aurionpro Solutions Ltd - 532668 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Aurionpro secures US$ 7 million order from a leading Southeast Asian Bank Othe"
+    },
+    {
+     "filed": "2026-12-14",
+     "value_cr": 64.52,
+     "display": "US$ 7 mn",
+     "currency": "USD",
+     "fx": "USD/INR 92.17 (2026-12-14, Yahoo INR=X)",
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2006b93a-d3b0-44de-9c29-ab736f481f3a.pdf",
+     "subject": "Aurionpro Solutions Ltd - 532668 - Announcement under Regulation 30 (LODR)-Press Release / Media Release Aurionpro secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corpo"
+    },
+    {
+     "filed": "2026-12-14",
+     "value_cr": 64.67,
+     "display": "US$ 7 mn",
+     "currency": "USD",
+     "fx": "USD/INR 92.381 (2026-12-14, Yahoo INR=X)",
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/AURIONPRO_14122026155116_Receiving_of_Order_South_East_Asian_Bank_sd.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Aurionpro Secures US$ 7 Million Order from a Leading Southeast Asian Bank"
     }
    ]
   },
@@ -25316,6 +25616,16 @@
      "src": "BSE",
      "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ea187321-788b-4348-ab6e-f50cabdab54c.pdf",
      "subject": "Loyal Equipments Ltd - 539227 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) We are pleased to informed you that our company has received a Contract from Bhar"
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 7.2,
+     "display": "₹ 7.2 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1efaf08-9034-430b-993d-0a6f4c14cbdb.pdf",
+     "subject": "Loyal Equipments Ltd - 539227 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) We are pleased to inform that our company has received a contract from Burckhardt"
     }
    ]
   },
@@ -26055,17 +26365,375 @@
      "subject": "Updates Shreyas Fabtech Limited has informed the Exchange regarding 'General Update   Shreyas Fabtech Limited Secures New Export Order of USD 4,071,900.00'."
     }
    ]
+  },
+  "INE0APB01032": {
+   "name": "Mangalam Global Enterprise Ltd",
+   "nse": null,
+   "bse": "544273",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18691edd-3f46-4ff9-9c5a-26a0ca65cc73.pdf",
+     "subject": "Mangalam Global Enterprise Ltd - 544273 - Announcement Under Regulation 30 (LODR)-Updates Mangalam Global Enterprise Limited has informed the Exchange about the execution of a Letter of Intent (LOI) d"
+    }
+   ]
+  },
+  "INE557Z01018": {
+   "name": "Power and Instrumentation (Gujarat) Ltd",
+   "nse": "PIGL",
+   "bse": "543912",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 3.53,
+     "display": "₹ 3.53 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4341898e-6c69-491d-bdd0-ec980505bff2.pdf",
+     "subject": "Power and Instrumentation (Gujarat) Ltd - 543912 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order PFA Company Update Award of Order / Receipt of Order"
+    },
+    {
+     "filed": "2026-12-16",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a7eafb3-2229-45bc-9d96-cf6083185a4d.pdf",
+     "subject": "Power and Instrumentation (Gujarat) Ltd - 543912 - Announcement under Regulation 30 (LODR) - Awarding of order(s) or contract(s) Receipt of Letter of Intent for Hisar Airport Others "
+    }
+   ]
+  },
+  "INE0FHS01024": {
+   "name": "Deep Industries Ltd",
+   "nse": null,
+   "bse": "543288",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 208.0,
+     "display": "₹ 208 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/364d9de8-c190-4f86-864c-27c96dfef89e.pdf",
+     "subject": "Deep Industries Ltd - 543288 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Announcement in respect of Letter of Award received from Oil and Natural Gas Corporation Limited "
+    }
+   ]
+  },
+  "INE246B01019": {
+   "name": "Ramco Systems Ltd",
+   "nse": null,
+   "bse": "532370",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 0.32,
+     "display": "₹ 3.23 mn",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/02a21065-84d9-4eb8-8c7e-f31b03e70dfa.pdf",
+     "subject": "Ramco Systems Ltd - 532370 - Announcement U/R 30 Of SEBI (LODR) - Updates On Disclosure Letter Dated March 3, 2025 We hereby inform you about the receipt of an Order passed by Additional Commissioner "
+    }
+   ]
+  },
+  "INE075B01020": {
+   "name": "Sical Logistics Ltd",
+   "nse": "SICALLOG",
+   "bse": "520086",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 115.04,
+     "display": "₹ 115.04 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1b973a8a-4f19-4d1b-9599-68308e6286af.pdf",
+     "subject": "Sical Logistics Ltd - 520086 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Sical Logistics Limited has informed the exchange about the receipt of Letter of Acceptance. Comp"
+    }
+   ]
+  },
+  "INE0QTF01015": {
+   "name": "Vibhor Steel Tubes Ltd",
+   "nse": "VSTL",
+   "bse": "544124",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 4.46,
+     "display": "₹ 4.46 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e5d30cb4-d483-463e-a029-3c05d42c50be.pdf",
+     "subject": "Vibhor Steel Tubes Ltd - 544124 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Please find enclosed intimation regarding bagging of order. Others "
+    }
+   ]
+  },
+  "INE010V01017": {
+   "name": "L&T Technology Services Ltd",
+   "nse": "LTTS",
+   "bse": "540115",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 460.85,
+     "display": "US$ 50 mn",
+     "currency": "USD",
+     "fx": "USD/INR 92.17 (2026-12-14, Yahoo INR=X)",
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c201056f-6262-417a-b3f6-54b90e5c813d.pdf",
+     "subject": "L&T Technology Services Ltd - 540115 - Announcement under Regulation 30 (LODR) - Awarding of order(s) or contract(s) L&T Technology Services Limited has secured a $50 million cybersecurity engagement "
+    },
+    {
+     "filed": "2026-12-15",
+     "value_cr": 459.9,
+     "display": "US$ 50 mn",
+     "currency": "USD",
+     "fx": "USD/INR 91.98 (2026-12-15, Yahoo INR=X)",
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/LTTS_15122026133028_LTTSReg3015122026signed.pdf",
+     "subject": "Bagging/Receiving of orders/contracts L&T Technology Services Limited has secured a $50 million cybersecurity engagement from a leading global industrial technology enterprise. Intimation in this rega"
+    }
+   ]
+  },
+  "INE356Y01018": {
+   "name": "Sahajanand Medical Technologies Ltd",
+   "nse": "SMT",
+   "bse": "545001",
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f625be97-4d0a-41e5-ac94-66806b3eb879.pdf",
+     "subject": "Sahajanand Medical Technologies Ltd - 545001 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Receipt of an order for Vascular Concepts Limited (\"VCL\", merged with the Company"
+    }
+   ]
+  },
+  "INE0APB01016": {
+   "name": "Mangalam Global Enterprise Limited",
+   "nse": "MGEL",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/MGEL_15122026191326_MGEL-Execution_of_Letter_of_Intent_for_Healthy_roots_Signed.pdf",
+     "subject": "General Updates Mangalam Global Enterprise Limited has informed the Exchange about the execution of a Letter of Intent (LOI) dated December 15, 2026, for the proposed acquisition of the brand and busi"
+    }
+   ]
+  },
+  "INE0FHS01016": {
+   "name": "Deep Industries Limited",
+   "nse": "DEEPINDS",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 208.0,
+     "display": "₹ 208 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/DEEPINDS_15122026183902_Intimation.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Deep Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    }
+   ]
+  },
+  "INE0P7201019": {
+   "name": "Drone Destination Limited",
+   "nse": "DRONE",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 6.39,
+     "display": "₹ 6.39 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/DRONEDESTINATION_15122026154836_APSSLRSurveyWorkOrder.pdf",
+     "subject": "Updates Drone Destination Limited has informed the Exchange regarding 'Receipt of Work Order of Rs. 6.38 Crore from Survey, Settlements & Land Records Department, Govt of Andhra Pradesh for Spatial Da"
+    }
+   ]
+  },
+  "INE1EF801010": {
+   "name": "Clear Secured Services Limited",
+   "nse": "CSSL",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 8.91,
+     "display": "₹ 8.91 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/CSSL_15122026201624_Press_Release.pdf",
+     "subject": "Updates Clear Secured Services Limited has informed the Exchange regarding receipt of various Work Orders and Letter of Acceptance''."
+    }
+   ]
+  },
+  "INE1AE401014": {
+   "name": "Jayesh Logistics Limited",
+   "nse": "JAYESH",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-15",
+     "value_cr": 10.64,
+     "display": "₹ 10.64 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/JAYESHLOGISTICS_15122026180605_Stock_exchange_Intimation__1_.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Jayesh Logistics Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    }
+   ]
+  },
+  "INE160A01022": {
+   "name": "Punjab National Bank",
+   "nse": null,
+   "bse": "532461",
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": null,
+     "display": null,
+     "currency": null,
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/645038b7-ef31-4273-8e99-84dab8837e74.pdf",
+     "subject": "Punjab National Bank - 532461 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Disclosure under the Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)"
+    }
+   ]
+  },
+  "INE01C001026": {
+   "name": "Aartech Solonics Ltd",
+   "nse": null,
+   "bse": "542580",
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 8.14,
+     "display": "₹ 8.14 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/583aaa55-1a9b-49cb-b246-24ddee45801b.pdf",
+     "subject": "Aartech Solonics Ltd - 542580 - Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order Intimation of Receipt of Purchase Order from the Indian Army Company Update Award of Order / Rec"
+    }
+   ]
+  },
+  "INE920P01019": {
+   "name": "Laxmipati Engineering Works Ltd",
+   "nse": null,
+   "bse": "537669",
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 18.51,
+     "display": "₹ 18.51 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ebc43f80-b6c7-45de-a8ef-0689ebbffec4.pdf",
+     "subject": "Laxmipati Engineering Works Ltd - 537669 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) Intimation of receipt of purchase order. Others "
+    }
+   ]
+  },
+  "INE658D01029": {
+   "name": "Simplex Castings Ltd",
+   "nse": null,
+   "bse": "513472",
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 7.95,
+     "display": "₹ 7.95 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "BSE",
+     "doc": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e02c41f-ccf1-406f-83f3-70c660c8d27c.pdf",
+     "subject": "Simplex Castings Ltd - 513472 - Announcement under Regulation 30 (LODR)-Press Release / Media Release PLEASE FIND THE PRESS RELEASE ON SIMPLEX CASTINGS SECURES FRESH ORDER  WORTH RS 7.95 CR  FROM REPU"
+    }
+   ]
+  },
+  "INE01C001018": {
+   "name": "Aartech Solonics Limited",
+   "nse": "AARTECH",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 8.14,
+     "display": "₹ 8.14 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/AARTECH_16122026174228_20261216_Intimation_to_Stock_Exchange.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Aartech Solonics Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    }
+   ]
+  },
+  "INE888C01040": {
+   "name": "Sadhana Nitrochem Limited",
+   "nse": "SADHNANIQ",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 56.0,
+     "display": "₹ 56 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/SNCL_16122026171534_SNCL__Regulation__30__disclosure_16_12_2026.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Sadhana Nitrochem Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    }
+   ]
+  },
+  "INE22RC01013": {
+   "name": "Yogiraj Powertech Limited",
+   "nse": "YOGIRAJ",
+   "bse": null,
+   "wins": [
+    {
+     "filed": "2026-12-16",
+     "value_cr": 1.76,
+     "display": "₹ 1.76 cr",
+     "currency": "INR",
+     "fx": null,
+     "src": "NSE",
+     "doc": "https://nsearchives.nseindia.in/corporate/YOGIRAJ_16122026164355_YPL_-_BARC_Order_Intimation_with_Annexure_A.pdf",
+     "subject": "Bagging/Receiving of orders/contracts Yogiraj Powertech Limited has informed the Exchange about Bagging/Receiving of orders/contracts"
+    }
+   ]
   }
  },
- "built": "2026-12-14 19:36 IST",
+ "built": "2026-12-16 19:47 IST",
  "last_read": {
-  "at": "2026-12-14 19:36 IST",
+  "at": "2026-12-16 19:47 IST",
   "days_back": 4,
   "nse_only": false,
-  "letters_read": 68,
-  "wins_added": 46,
-  "problems": [
-   "BSE 2026-12-14 list incomplete"
-  ]
+  "letters_read": 47,
+  "wins_added": 23,
+  "problems": []
  }
 }
