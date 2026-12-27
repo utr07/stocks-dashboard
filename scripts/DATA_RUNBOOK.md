@@ -31917,3 +31917,138 @@ runs stayed green because of the `|| echo ::warning::`, so the failure went unno
 
 **Lesson.** A step whose failure is only a warning can stay broken for months. When a "failed this run: N" count equals the
 number of days attempted, treat it as a real outage.
+
+## §214c — NSE'S OWN FREE TOOL AS AN OUTSIDE READER OF PRICES AND SPLIT/BONUS FACTORS: check `px_nse_mcp`, nightly, rotating (2026-12-23, user: "Build nightly check")
+
+**Why.** §214a F1 moved the dashboard's Nifty-500 price history onto our own NSE store, which left the price check with nothing
+independent to read for members ("an independent reader of the store … is an open follow-up, not built"). NSE opened a free tool
+for AI assistants in late 2026 (NSE MCP, `https://mcp.nseindia.in/bhavcopy/cm/mcp`, no key): raw daily closes and the exchange's own
+list of corporate actions with an adjustment factor, for a ROLLING 5 years (23-Dec-2021 → 23-Dec-2026 on the day it was read). It
+carries no results, shareholding, deals or filings, so it is a reader for prices and split/bonus factors only.
+
+**What.** `scripts/xcheck/nse_mcp.py` (`PxNseMcp`, id `px_nse_mcp`, registered in `xcheck_run.py`, shown on both Data Checks pages).
+- factor cell: every split/bonus ex-date in `corp_actions(+_hist).json` or in NSE's list → same date, factor within 0.1 %.
+- price cell: every session in about a month around each corporate action (ours: split/bonus, rights, demerger; NSE: split/bonus)
+  plus the latest month → our adjusted close == NSE raw close × the product of OUR factors for later events, within 1 paisa or 0.02 %.
+- Scope: point-in-time Nifty 500 (a date counts only while a member; a past member gets the last month of its membership).
+- **Paced and small (user 2026-12-23: private checking only):** `XCHECK_MCP_N` stocks a night (default 20), one call every
+  `XCHECK_MCP_PACE` s (default 2), least-recently-read first → the 726-stock roster turns over in about 5 weeks. `XCHECK_MCP_ONLY=A,B`
+  reads named stocks; `XCHECK_MCP_CACHE=1` keeps the day's answers on disk for local reruns.
+- **State lives in the report**: `docs/xcheck.json → checks.px_nse_mcp.state` {sym: on, cmp, ok, f}. A finding stays listed until
+  that stock is read again; totals are the sum of every stock's latest reading. If the tool is unreachable the check does NOT
+  raise: it notes it and reports the previous readings.
+- **NSE's price figures are never written to the report** (NSE's terms: no storing or showing its data without permission). A price
+  finding carries OUR close, the date and the ratio.
+- Tests: `python3 scripts/test_xcheck_nse_mcp.py` (29 offline checks: wrong price, bond row, factor cases, one-sided bars, scope,
+  malformed rows, rotation, tool down, broken previous report).
+
+**Traps of the tool, each measured 2026-12-23:**
+1. `get_stock_history` returns ONE row per symbol-date and it may be a bond series (PFC N3/N5/N6/N8, RECLTD NG/NI…) or a block-deal
+   row (KIMS 28-Aug-2024, `BL`) in place of the share. 53 such cells: each day's `sec_bhavdata_full` EQ close × our factor equals
+   ours to the paisa. The check counts such rows in a note and never compares them.
+2. No bar for Saturday sessions 20-Jan-2024, 2-Mar-2024, 18-May-2024, 1-Feb-2025 (the bhavcopy files carry them; ours equals the
+   file on the 5 cells read). Listed in `TOOL_MISSING` → shown under "Tool gap". A weekend session NOT in that list stays OPEN until
+   its bhavcopy file is read — add it there only with the file's DATE1 and a close quoted.
+3. History before a rename needs the OLD ticker (IIFLWAM, MOTHERSUMI, AMIORG, INFIBEAM, HEG, MINDAIND); the action list answers on
+   the new one. The check retries with `_rename_map.json`'s old names.
+4. Demergers and rights carry NSE factor 1.0. Ours are applied, so the price test rebuilds with OUR factors — it proves the store is
+   the raw tape × our ledger, NOT that a demerger/rights factor is right.
+5. NSE serves `sec_bhavdata_full_08082022.csv` as an .xlsx workbook under the .csv name.
+6. A holiday / unknown date is answered with another day's close and no error — compare only rows whose own `date` you asked for.
+
+**First read (2026-12-23, checkout `2b1445f39`, all 133 point-in-time members with a split/bonus since 23-Dec-2021; files in
+`~/stocks-cache/nse-mcp-xcheck/`):** factors 152 of 152 match. Price cells 7,005: 6,730 equal within 1 paisa; 53 = trap 1 (THEIR
+ERROR, each read in its file); 133 = the build day's own bar, not judged; **89 UNKNOWN** — SAREGAMA 49, HEGAM 26, BEML 14, all before
+a demerger, 1–2.4 paise (≤ 0.0096 %): the store's applied demerger factor differs from `demerger_adj.json`'s 4-decimal figure at the
+5th decimal (implied 0.936364 vs 0.9364, 0.796112 vs 0.7961, 0.35698 vs 0.357). Why the store's factor is not the ledger's is NOT
+traced; the 0.02 % tolerance exists for this and must not be widened to hide anything larger. Our errors found: 0.
+
+**A listed finding is a candidate, never a verdict** (§0 first rule): read that day's `sec_bhavdata_full_DDMMYYYY.csv` (check DATE1)
+or the action's notice, then heal through the ledger or record an accept in `scripts/xcheck_accept.json`.
+
+## §214d — a flagged cell can be a RE-FILED result: read the latest version and the corrigendum (2026-12-25)
+
+All 2,416 cells that `fund_pbt_tax` / `fund_eps_shares` listed were read against their own filing (XBRL for 2018+, NSE archive
+page before). 1,987 matched the filing's profit row; 425 stay UNKNOWN (PDF not read, or no filing obtained); **4 were OUR ERROR,
+all re-filed results**, each then confirmed on the page image of the company's PDF and healed via `fund_cell_fix.json` +
+`revop_cell_fix.json`:
+
+* **ITI Mar-2026 std/con 375.36 / 375.14 -> 435.91 / 436.10.** The company's corrigendum (BSE 3-Jun-2026, `608a61d5-…pdf`) substitutes
+  the fourth-quarter figures of its 29-May-2026 results. The 22-Oct-2026 entries had moved the cell the other way from the
+  superseded 29-May PDF; they are now under `retracted`.
+* **MUTHOOTFIN Sep-2026 std 3,186.25 -> 2,976.63.** The first XBRL carried tax 806.27; the PDF of the same day prints 1,015.89.
+* **MTARTECH Sep-2026 std 110.06 -> 59.83**, revenue 767.49 -> 406.76, op 184.21 -> 99.15, EBIT 163.37 -> 88.01. The first XBRL
+  tagged the half-year (1-Apr..30-Sep) as its only period.
+
+Rules that came out of it:
+1. Before judging a quarter from a results PDF, list the company's BSE announcements for the following weeks and look for a
+   **corrigendum / revised results**; and list every XBRL version filed for that quarter and basis.
+2. Neither "first filed wins" nor "latest wins" is safe (MMTC Jun-2024 c and SIEMENS Jun-2025: the later file is a different
+   period dated to the quarter). Test each version against its own EPS x shares and year-to-date minus earlier quarters.
+3. A quarter whose only XBRL context spans more than ~100 days is a cumulative figure, not the quarter.
+Working record: `~/stocks-cache/xcheck-fund-1224/` (STATUS.md, verdicts.csv).
+
+### 214e. Index closes in `indices_hist.json` are a live-watch SNAPSHOT — trued up from the official file  (2026-12-26)
+
+Found by reading `docs/indices_hist.json` against NSE's free MCP tool (`get_index_history`, private checking only) and then
+against NSE's own daily file for every differing cell. 120 of our 131 indices compared over 110 sessions (20-Jul..24-Dec-2026):
+close 12,983 agree, P/E 6,804, P/B 6,912, dividend yield 6,912 agree. **31 cells were OUR ERROR**: the Nifty SME Emerge close
+on 31 sessions (11-Sep..19-Nov-2026) was up to 0.45 points (0.003%) off `ind_close_all_DDMMYYYY.csv` (11-Sep: file 15,142.75,
+stored 15,142.30). Cause: `fetch_index_table.py` stores whatever LiveIndicesWatch shows when the job runs and never revisits a
+past date. `docs/nifty_sme_emerge.json` (built from the daily file) already held the right figure on all 31.
+
+Fix: `fetch_index_table.py` `true_up(hist)` replaces a stored daily close with the official end-of-day close wherever they
+differ (`OFFICIAL_EOD` = index name -> file with a `px` {date: close} series; today only Nifty SME Emerge). It runs inside every
+refresh, and `--true-up-only` applies it with no fetch. Only dates already held are touched; a missing file changes nothing.
+Checked: exactly 31 cells changed, all 31 now equal the NSE file, a second run changes 0.
+
+Traps measured the same day: the MCP tool has **no row for 8-Nov-2026** (Sunday Muhurat session) or **1-Feb-2026** (Budget
+Sunday) for indices or stocks — `ind_close_all_08112026.csv` and `sec_bhavdata_full_01022026/08112026.csv` have them and equal
+ours — so its moving averages start one session early; its 52-week high/low are intraday, ours are closes; 11 of our indices
+(4 Bharat Bond, 7 G-Sec) are not in the tool. Not verified: those 11. Working record: `~/stocks-cache/nse-checks-1226/`.
+
+### 214f. Stock page: Correlation with Nifty (6m) + Peers "Max fall 1Y"  (2026-12-26)
+
+Two of the feature ideas from the NSE free-tool research, both computed from OUR price store (nothing NSE-sourced is shown).
+- **Correlation with Nifty (6m)** under Beta in the Technicals card of `stock.html` / `stock-old.html`: page-only function
+  `corrNifty(tkr, off)` — the same 120-calendar-day window and the same return pairs as the engine's `beta`, so the two always
+  describe the same days. It is NOT an engine field (no ENGINE_VER change, nothing for stock-backtest.html to mirror).
+- **Max fall 1Y** in Peer comparison: `build_stock_slices.py` `build_peer_stats` adds the worst peak-to-trough fall of the
+  adjusted close over the same last year as the 1Y return (None under 30 bars); peer rows are now
+  `[sym, name, mcap, pe, r1y, maxfall1y]`. A slice cut before this change has 5 fields and the page prints "—".
+  The column appears on the live site at the next `refresh-backtest-data.yml` run (that job cuts `stk/`).
+Checked: RELIANCE 27.3% equals an independent recompute from the price store; sort both ways; 5-field slice; phone width
+(table scrolls inside its card, page does not); sw cache v353.
+
+### 214g. Market Wrap page (market-wrap.html)  (2026-12-26)
+
+The "daily market wrap" idea from the NSE free-tool research, built ONLY from our own data (nothing NSE-MCP-sourced is shown).
+- **Builder:** `scripts/build_market_wrap.py` -> `docs/market_wrap.json`, the last 30 sessions, newest first. Stateless: every
+  run recomputes all 30 days from the price store (`SF_BIN`), `scripts/indices_history.json` (point-in-time Nifty 500),
+  `docs/idx_ohlc/` (index open/high/low/close), `docs/indices.json` (which indices are sectoral) and `docs/fii_dii.json`.
+  Same conventions as `build_market_breadth.py`; its adv / dec / 52w hi / lo / n52 / % above 200-DMA equal
+  `docs/market_breadth.json` on all 30 days (checked 2026-12-26). A second run on the same inputs writes the identical file.
+- **Job:** a non-fatal step in `refresh-market-mood.yml` (21:35 IST, after refresh-indices 21:05); the file rides the
+  ci_land snapshot + `git add` lists. A day with no index bar / no FII row carries nulls and the page prints "—".
+- **Page:** one design only (not in theme.js OLD_PAGES); Markets menu + page tabs; `?d=YYYY-MM-DD` opens a past day,
+  an unknown date opens the latest. sw cache v354.
+- **Known gap:** the 52-week lists are capped at 20 names (the count is always the full number).
+
+### 214h. The 425 UNKNOWN cells of §214d read from their results PDFs: three held TOTAL profit, not the owners' share  (2026-12-27)
+
+The 425 cells §214d left UNKNOWN were read from each cell's own results PDF: text layer / OCR first, then page images (400 dpi
+crop of the date-header band + the target rows, with an arithmetic or next-column control) for every cell the text could not settle.
+Result: 324 equal their own filing, 3 equal by arithmetic on the filing's own rows, 4 equal only a later filing's comparative
+column, 1 differs by 0.01 (MTNL Jun-2018 std, cause not established), 22 have a PDF that cannot settle the cell (annual-only
+columns, statement missing), 68 have no PDF on either exchange, and **3 were OUR ERROR** — a consolidated cell holding the TOTAL
+profit row where the page prints a separate owners row. Healed via `fund_cell_fix.json` + `revop_cell_fix.json` (pat_con mirror):
+
+* **DALBHARAT Jun-2021 con 238 -> 227** (NCI 11). **LTF Jun-2022 con 261.17 -> 262.10** (NCI (0.93)). **THELEELA Mar-2026 con
+  171.72 -> 171.77** (NCI (0.46) mn). Each read on its own filing AND on the next quarter's comparative column; no corrigendum.
+
+Rules that came out of it:
+1. The XBRL "owners" tag can carry the OTHER COMPREHENSIVE INCOME owners row (Dalmia 208, Leela 264.09 mn). An XBRL owners figure
+   that equals neither profit nor profit minus NCI is a mis-tag — read the PDF, do not use it.
+2. Old March-quarter filings often print only annual columns; the quarter is then not readable from its own filing (stays UNKNOWN).
+3. Sideways pages: rotate the rendered page first, then crop (crops taken in stored-page coordinates land on the wrong rows).
+Working record: `~/stocks-cache/xcheck-fund-1224/` (STATUS.md, pdf_verdicts_final.csv, img_verdicts.jsonl).

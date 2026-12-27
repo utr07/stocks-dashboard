@@ -127,12 +127,12 @@
  "BUILDPRO|20260331": {
   "n": 1,
   "why": "vision",
-  "last": "2026-11-28"
+  "last": "2026-12-21"
  },
  "BUILDPRO|20251231": {
   "n": 1,
   "why": "vision",
-  "last": "2026-11-28"
+  "last": "2026-12-21"
  },
  "CLEANMAX|20260331": {
   "n": 1,
@@ -267,7 +267,7 @@
  "SHADOWFAX|20251231": {
   "n": 1,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
  },
  "SHILCTECH|20260331": {
   "n": 1,
@@ -312,12 +312,12 @@
  "ADVENTHTL|20251231": {
   "n": 1,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-21"
  },
  "ADVENTHTL|20250930": {
   "n": 1,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-21"
  },
  "ARSSBL|20251231": {
   "n": 1,
@@ -3225,9 +3225,9 @@
   "last": "2026-07-31"
  },
  "NFPSAMPOOR|20260331": {
-  "n": 3,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-20"
  },
  "NIDAN|20260331": {
   "n": 0,
@@ -3430,9 +3430,9 @@
   "last": "2026-08-02"
  },
  "QLINE|20260331": {
-  "n": 3,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-20"
  },
  "QUADPRO|20260331": {
   "n": 0,
@@ -3515,9 +3515,9 @@
   "last": "2026-08-04"
  },
  "RFBL|20260331": {
-  "n": 2,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-21"
  },
  "RICHA|20260331": {
   "n": 0,
@@ -3645,9 +3645,9 @@
   "last": "2026-08-08"
  },
  "SATTVAENGG|20260331": {
-  "n": 1,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "SAVY|20260331": {
   "n": 0,
@@ -4170,29 +4170,29 @@
   "last": "2026-10-08"
  },
  "SHRIKANHA|20260331": {
-  "n": 1,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "SHYAMDHANI|20260331": {
-  "n": 1,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "SILKY|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-11-22"
+  "n": 2,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-22"
  },
  "SILKY|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-11-22"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-22"
  },
  "SIMCA|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-04"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "SONUINFRA|20260331": {
   "n": 0,
@@ -4210,19 +4210,19 @@
   "last": "2026-10-09"
  },
  "SPCON|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 4,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "SPEB|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 4,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "STRIDERS|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 3,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "TEJA|20260331": {
   "n": 5,
@@ -4235,9 +4235,9 @@
   "last": "2026-10-05"
  },
  "VALUE360|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-16"
+  "n": 3,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "ARCIL|20260630": {
   "n": 5,
@@ -4264,25 +4264,15 @@
   "why": "no result PDF found",
   "last": "2026-10-10"
  },
- "VEDPOWER|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-06"
- },
  "VICTORYEV|20260331": {
   "n": 5,
   "why": "no result PDF found",
   "last": "2026-10-10"
  },
- "VIGOR|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-07"
- },
  "VIGOR|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-07"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "VISDEM|20260331": {
   "n": 0,
@@ -4290,14 +4280,14 @@
   "last": "2026-10-07"
  },
  "VISL|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-27"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "VIVIDEL|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 3,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "VMOBILE|20260331": {
   "n": 5,
@@ -4310,9 +4300,9 @@
   "last": "2026-10-11"
  },
  "VOGL|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-29"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "VOLERCAR|20260630": {
   "n": 0,
@@ -4332,7 +4322,7 @@
  "YAAP|20260331": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-08"
+  "last": "2026-12-26"
  },
  "ZTECH|20260630": {
   "n": 0,
@@ -4555,14 +4545,14 @@
   "last": "2026-10-19"
  },
  "TIKONA|20260630": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-23"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "TIKONA|20260331": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-23"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "BENARAS|20260930": {
   "n": 5,
@@ -4654,11 +4644,6 @@
   "why": "no anchor (text+vision)",
   "last": "2026-11-02"
  },
- "TIKONA|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-23"
- },
  "OBSCP|20260630": {
   "n": 0,
   "why": "vision",
@@ -4724,11 +4709,6 @@
   "why": "no result PDF found",
   "last": "2026-10-30"
  },
- "VISL|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-27"
- },
  "SKFINDUS|20260630": {
   "n": 0,
   "why": "vision",
@@ -4772,7 +4752,7 @@
  "USHAFIN|20251231": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
  },
  "WAKEFIT|20260630": {
   "n": 0,
@@ -4832,7 +4812,7 @@
  "AMCL|20250930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-21"
  },
  "MKEXIM|20260930": {
   "n": 5,
@@ -4845,9 +4825,9 @@
   "last": "2026-11-02"
  },
  "VOGL|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-10-29"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "JPL|20260930": {
   "n": 4,
@@ -4867,7 +4847,7 @@
  "OMPOWER|20260930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
  },
  "ANONDITA|20250930": {
   "n": 0,
@@ -4947,7 +4927,7 @@
  "BALAJIPHOS|20250930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BANSAL|20250930": {
   "n": 0,
@@ -4970,14 +4950,14 @@
   "last": "2026-11-02"
  },
  "BUILDPRO|20250930": {
-  "n": 3,
+  "n": 4,
   "why": "no result PDF found",
-  "last": "2026-11-28"
+  "last": "2026-12-21"
  },
  "CEDAAR|20250930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-11-02"
+  "last": "2026-12-21"
  },
  "BONFIG|20260930": {
   "n": 2,
@@ -5254,11 +5234,6 @@
   "why": "no anchor (text+vision)",
   "last": "2026-12-10"
  },
- "SILKY|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-11-22"
- },
  "AMAGI|20260930": {
   "n": 0,
   "why": "vision",
@@ -5307,7 +5282,7 @@
  "USHAFIN|20260930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
  },
  "VEEFIN|20260630": {
   "n": 5,
@@ -5332,7 +5307,7 @@
  "ADDICTIVE|20250930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-22"
  },
  "AGL|20250930": {
   "n": 5,
@@ -5350,14 +5325,14 @@
   "last": "2026-12-14"
  },
  "BONFIG|20260630": {
-  "n": 3,
+  "n": 4,
   "why": "no result PDF found",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BONFIG|20250930": {
-  "n": 3,
+  "n": 4,
   "why": "no result PDF found",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BRANDMAN|20250930": {
   "n": 1,
@@ -5385,14 +5360,14 @@
   "last": "2026-12-04"
  },
  "BCSSL|20250930": {
-  "n": 2,
+  "n": 3,
   "why": "no result PDF found",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BLSPOLY|20250930": {
-  "n": 2,
+  "n": 3,
   "why": "no result PDF found",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "CLASSICEIL|20260331": {
   "n": 0,
@@ -5560,99 +5535,99 @@
   "last": "2026-12-16"
  },
  "GENXAI|20260930": {
-  "n": 4,
+  "n": 5,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-17"
  },
  "GJL|20260930": {
-  "n": 3,
+  "n": 5,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-18"
  },
  "INVICTA|20260930": {
-  "n": 2,
+  "n": 5,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-19"
  },
  "MANILAM|20260930": {
-  "n": 2,
+  "n": 5,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-19"
  },
  "MARC|20260930": {
-  "n": 2,
+  "n": 5,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-19"
  },
  "NEOCHEM|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "NFPSAMPOOR|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "QLINE|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "RFBL|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-23"
  },
  "SATTVAENGG|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-05"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "SHRIKANHA|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "SHYAMDHANI|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 5,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-24"
  },
  "SPCON|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 4,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "SPEB|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 4,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "STRIDERS|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 4,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "TEJA|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 3,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "VIVIDEL|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 3,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "VMOBILE|20260930": {
-  "n": 0,
-  "why": "vision",
-  "last": "2026-12-08"
+  "n": 1,
+  "why": "no anchor (text+vision)",
+  "last": "2026-12-26"
  },
  "YAAP|20260930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-08"
+  "last": "2026-12-26"
  },
  "AAKAAR|20260930": {
   "n": 0,
@@ -5692,7 +5667,7 @@
  "AMCL|20260930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-16"
+  "last": "2026-12-21"
  },
  "ANONDITA|20260930": {
   "n": 0,
@@ -5715,14 +5690,14 @@
   "last": "2026-12-13"
  },
  "AVIENCE|20250930": {
-  "n": 2,
+  "n": 3,
   "why": "no result PDF found",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BAGDIGITAL|20260930": {
   "n": 0,
   "why": "vision",
-  "last": "2026-12-13"
+  "last": "2026-12-21"
  },
  "BAJAJNIV|20260630": {
   "n": 0,
@@ -5745,18 +5720,38 @@
   "last": "2026-12-13"
  },
  "GUJVICTORY|20260630": {
-  "n": 2,
+  "n": 5,
   "why": "no result PDF found",
-  "last": "2026-12-16"
+  "last": "2026-12-19"
+ },
+ "MEHTAHITEC|20260630": {
+  "n": 5,
+  "why": "no result PDF found",
+  "last": "2026-12-20"
+ },
+ "LALBABA|20260630": {
+  "n": 5,
+  "why": "no result PDF found",
+  "last": "2026-12-23"
  },
  "ANNU|20260930": {
   "n": 1,
   "why": "no anchor (text+vision)",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
  },
- "MEHTAHITEC|20260630": {
+ "APPLCONTNR|20260630": {
   "n": 1,
   "why": "no result PDF found",
-  "last": "2026-12-16"
+  "last": "2026-12-26"
+ },
+ "HOTELPOLO|20260630": {
+  "n": 1,
+  "why": "no result PDF found",
+  "last": "2026-12-26"
+ },
+ "UJINPHARMA|20260630": {
+  "n": 1,
+  "why": "no result PDF found",
+  "last": "2026-12-26"
  }
 }

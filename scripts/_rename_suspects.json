@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-24",
  "pairs": [
   {
    "old": "ABCOTS",
@@ -57,6 +57,17 @@
    "newIsin": "INE726G01019"
   },
   {
+   "old": "TAJGVK",
+   "new": "KRISHNAGVK",
+   "via": "symbolchange.csv",
+   "oldName": "Taj Gvk Hotels & Resorts Ltd",
+   "newName": "KRISHNA GVK LUXURY HOTELS LIMITED",
+   "oldLast": 20261216,
+   "newFirst": 20261217,
+   "oldIsin": "INE586B01026",
+   "newIsin": "INE586B01026"
+  },
+  {
    "old": "LAL",
    "new": "MONTEIL",
    "via": "symbolchange.csv",
@@ -77,6 +88,28 @@
    "newFirst": 20261126,
    "oldIsin": "",
    "newIsin": "INE398B01018"
+  },
+  {
+   "old": "MOM50",
+   "new": "MONIFTY",
+   "via": "symbolchange.csv",
+   "oldName": "MOM50",
+   "newName": "MONIFTY",
+   "oldLast": 20261215,
+   "newFirst": 20261216,
+   "oldIsin": "INF247L01536",
+   "newIsin": ""
+  },
+  {
+   "old": "MOM100",
+   "new": "MOMID100",
+   "via": "symbolchange.csv",
+   "oldName": "MOM100",
+   "newName": "MOMID100",
+   "oldLast": 20261215,
+   "newFirst": 20261216,
+   "oldIsin": "INF247L01023",
+   "newIsin": ""
   },
   {
    "old": "ROML",
